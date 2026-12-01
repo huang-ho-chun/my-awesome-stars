@@ -398,6 +398,8 @@
 ## 💻 開發工具與效率
 
 ### 代碼審查與質量
+- **[fast-anything](https://github.com/EL4CTEO/fast-anything)** - 找出程式效能瓶頸，讓 Coding Agent 將適合的函式移植到 Rust，並重播原始呼叫來核對結果。 (⭐ 5,230)
+  - [詳細說明](research-notes/EL4CTEO--fast-anything.md)
 - **[Codex Security](https://github.com/openai/codex-security)** - 掃描程式庫安全弱點、驗證發現並產生修補建議的 CLI、SDK 與 Codex 工作流程。 (⭐ 13,856)
   - [詳細說明](research-notes/openai--codex-security.md)
 - **[open-code-review](https://github.com/alibaba/open-code-review)** - 結合規則選檔與 LLM 判斷的本機程式碼審查工具。 (⭐ 30,647)
@@ -408,6 +410,8 @@
   - [詳細說明](research-notes/affaan-m--ECC.md)
 
 ### 代碼理解
+- **[Floorplan](https://github.com/haydenschmitty/floorplan)** - 讓 Claude Code 或 Codex 建立互動式程式架構圖，可從畫面追蹤前端請求、後端端點與相關檔案。 (⭐ 7,392)
+  - [詳細說明](research-notes/haydenschmitty--floorplan.md)
 - **[Graphify](https://github.com/Graphify-Labs/graphify)** - 在本機解析程式碼及文件，建立可查詢的關係圖，供 Coding Agent 追查呼叫路徑與系統脈絡。 (⭐ 135,384)
   - [詳細說明](research-notes/Graphify-Labs--graphify.md)
 - **[REA](https://github.com/morluto/rea)** - 透過 MCP 與命令列分析應用、網站及執行檔，追查功能並附上證據。 (⭐ 27,048)
