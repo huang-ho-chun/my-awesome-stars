@@ -88,6 +88,16 @@
   - [詳細說明](research-notes/microsoft--VibeVoice.md)
 
 ### Agent Skills
+- **[Formosa Humanizer](https://github.com/nagameTW/formosa-humanizer)** - 依台灣用語與中文標點潤飾繁中草稿，並提供常見用語對照。 (⭐ 29)
+  - [詳細說明](research-notes/nagameTW--formosa-humanizer.md)
+- **[zh-tw-humanizer](https://github.com/acchuang/zh-tw-humanizer)** - 提供台灣華語潤稿規則與離線比對腳本，協助核對改稿前後的數字、日期與引文。 (⭐ 15)
+  - [詳細說明](research-notes/acchuang--zh-tw-humanizer.md)
+- **[writing-skills.TW](https://github.com/aeopress/writing-skills.TW)** - 將繁中在地化、行文節奏打磨與寓言式概念學習整理成 Claude Code 寫作工具組。 (⭐ 14)
+  - [詳細說明](research-notes/aeopress--writing-skills.TW.md)
+- **[Stop Slop](https://github.com/hardikpandya/stop-slop)** - 以句型、語氣與資訊密度規則精簡英文散文中的套話。 (⭐ 19,408)
+  - [詳細說明](research-notes/hardikpandya--stop-slop.md)
+- **[Humanizer](https://github.com/blader/humanizer)** - 依維基百科編輯指南辨識 AI 草稿的常見套語並潤飾行文。 (⭐ 76,529)
+  - [詳細說明](research-notes/blader--humanizer.md)
 - **[sakurai-skill](https://github.com/kociden/sakurai-skill)** - 將櫻井政博遊戲製作影片字幕整理成可供 Agent 規劃與檢視遊戲體驗的日文 Skill。 (⭐ 481)
   - [詳細說明](research-notes/kociden--sakurai-skill.md)
 - **[blender-skills](https://github.com/arjun988/blender-skills)** - 提供 Blender 建模、材質、燈光與匯出的專用 Agent Skills，需搭配 Blender MCP。 (⭐ 2,768)
