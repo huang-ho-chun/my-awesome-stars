@@ -155,6 +155,8 @@
   - [詳細說明](research-notes/zarazhangrui--follow-builders.md)
 
 ### 其他 Agent 相關
+- **[BettaFish（微輿）](https://github.com/666ghj/BettaFish)** - 以多個 AI Agent 搜尋新聞與社群資料，整理觀點並產出互動式 HTML 輿情報告。 (⭐ 42,861)
+  - [詳細說明](research-notes/666ghj--BettaFish.md)
 - **[agentic-rag-for-dummies](https://github.com/GiovanniPasq/agentic-rag-for-dummies)** - 用 LangGraph 示範 Agentic RAG 組件與流程的教學專案。 (⭐ 4,172)
   - [詳細說明](research-notes/GiovanniPasq--agentic-rag-for-dummies.md)
 - **[CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S)** - 蒐集 AI 服務的系統提示、指引與工具定義的資料庫。 (⭐ 49,920)
