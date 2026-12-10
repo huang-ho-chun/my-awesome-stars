@@ -263,6 +263,8 @@
   - [詳細說明](research-notes/liquidslr--system-design-notes.md)
 
 ### 其他教程
+- **[人間防騙指南](https://github.com/QERSSD/HowToAvoidScams)** - 收錄常見詐騙警訊與案例，附生活自查、互動練習和離線閱讀版本。 (⭐ 555)
+  - [詳細說明](research-notes/QERSSD--HowToAvoidScams.md)
 - **[Atlas of Physics](https://github.com/nathanliow/atlas-of-physics)** - 以可捲動、可拆解的 3D 圖解與練習題，互動呈現 AP Physics 1 及 AP Physics C 的力學與電磁學概念。 (⭐ 373)
   - [詳細說明](research-notes/nathanliow--atlas-of-physics.md)
 - **[agents-from-scratch](https://github.com/langchain-ai/agents-from-scratch)** - 以郵件助理範例學習 Agent、評估、人工確認與記憶。 (⭐ 2,225)
@@ -300,6 +302,8 @@
   - [詳細說明](research-notes/andyhuo520--aetherviz-master.md)
 
 ### 視覺內容
+- **[KomaRig](https://github.com/haskaomni/koma-rig)** - 將 2D 角色插畫拆成圖層，在瀏覽器校準骨架錨點、預覽動作並匯出角色素材包。 (⭐ 298)
+  - [詳細說明](research-notes/haskaomni--koma-rig.md)
 - **[mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)** - 透過 MCP 讓 AI 助理在 Blender 中建立與修改 3D 場景的社群整合工具。 (⭐ 34,332)
   - [詳細說明](research-notes/ahujasid--mcp-for-blender.md)
 - **[M3E Canvas](https://github.com/lnkiai/m3e-canvas)** - 在瀏覽器草擬 Material 3 Expressive 畫面流程並複製給 Coding Agent 的提示詞。 (⭐ 10,340)
