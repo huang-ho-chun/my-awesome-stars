@@ -88,6 +88,10 @@
   - [詳細說明](research-notes/microsoft--VibeVoice.md)
 
 ### Agent Skills
+- **[pstack-claude](https://github.com/michael-denyer/pstack-claude)** - 將 Cursor 的 pstack 開發流程移植到 Claude Code、Codex 等工具，並提供跨工具安裝器。 (⭐ 5,532)
+  - [詳細說明](research-notes/michael-denyer--pstack-claude.md)
+- **[pstack（獨立鏡像）](https://github.com/backnotprop/pstack)** - 將 Cursor 的 pstack 整理成可分開安裝的 Agent Skills，涵蓋測試、架構討論與驗證。 (⭐ 7,024)
+  - [詳細說明](research-notes/backnotprop--pstack.md)
 - **[Formosa Humanizer](https://github.com/nagameTW/formosa-humanizer)** - 依台灣用語與中文標點潤飾繁中草稿，並提供常見用語對照。 (⭐ 29)
   - [詳細說明](research-notes/nagameTW--formosa-humanizer.md)
 - **[zh-tw-humanizer](https://github.com/acchuang/zh-tw-humanizer)** - 提供台灣華語潤稿規則與離線比對腳本，協助核對改稿前後的數字、日期與引文。 (⭐ 15)
@@ -201,6 +205,8 @@
   - [詳細說明](research-notes/microsoft--AI-For-Beginners.md)
 
 ### Agent 專業
+- **[CS 329Z Learning Wiki](https://github.com/bohr109/cs329z-learning-notes)** - 按 Stanford CS 329Z 課程整理 Agent 講義、實務案例與自學路徑。 (⭐ 593)
+  - [詳細說明](research-notes/bohr109--cs329z-learning-notes.md)
 - **[AI Agent Handbook](https://github.com/aliyun/ai-agent-handbook)** - 阿里雲的開源 Agent 白皮書，整理架構、建構、運行、治理、評估及企業案例。 (⭐ 2,076)
   - [詳細說明](research-notes/aliyun--ai-agent-handbook.md)
 - **[ai-agent-book](https://github.com/bojieli/ai-agent-book)** - 從 Agent 設計原理到工程實作的中文開源書與實驗。 (⭐ 47,959)
@@ -263,6 +269,8 @@
   - [詳細說明](research-notes/liquidslr--system-design-notes.md)
 
 ### 其他教程
+- **[開口小島](https://github.com/modengsir/speaking-island)** - 以小熊野餐任務帶幼兒練習英文水果、顏色與簡短請求，提供配音與圖卡。 (⭐ 73)
+  - [詳細說明](research-notes/modengsir--speaking-island.md)
 - **[人間防騙指南](https://github.com/QERSSD/HowToAvoidScams)** - 收錄常見詐騙警訊與案例，附生活自查、互動練習和離線閱讀版本。 (⭐ 555)
   - [詳細說明](research-notes/QERSSD--HowToAvoidScams.md)
 - **[Atlas of Physics](https://github.com/nathanliow/atlas-of-physics)** - 以可捲動、可拆解的 3D 圖解與練習題，互動呈現 AP Physics 1 及 AP Physics C 的力學與電磁學概念。 (⭐ 373)
@@ -589,6 +597,8 @@
 ## 🔧 其他實用工具
 
 ### 系統與應用
+- **[Argus](https://github.com/Ray-lea/Argus)** - 在 Windows 查看程序、硬體負載和資源歷史，並找出占用檔案或連接埠的程序。 (⭐ 16,176)
+  - [詳細說明](research-notes/Ray-lea--Argus.md)
 - **[Pokémon Heartfelt Gold](https://github.com/Trinsic64/Heartfelt-Gold)** - 為《Pokémon HeartGold》重新設計地圖、遭遇與訓練家配置的非官方 ROM patch。 (⭐ 157)
   - [詳細說明](research-notes/Trinsic64--Heartfelt-Gold.md)
 - **[RuView](https://github.com/ruvnet/RuView)** - 以 WiFi CSI 與感測節點研究空間有人、活動及生命徵象，功能仍在 beta。 (⭐ 104,242)
