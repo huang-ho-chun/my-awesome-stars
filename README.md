@@ -6,6 +6,8 @@
 
 ---
 
+[九個主分類的試讀筆記與實測建議](dashboard/pilot-2026-12-16.md)
+
 ## 📑 Table of Contents
 
 - [🤖 AI Agent & 大模型](#-ai-agent--大模型)
@@ -674,7 +676,7 @@
 
 ## 📊 統計數據
 
-- **Total Stars**: 252 repositories
+- **Total Stars**: 270 repositories（本頁去重後的收錄數）
 - **Highest Stars**: awesome (506,592 ⭐)
 - **Main Categories**: AI/Agent (40%), Learning Resources (15%), Design & Visualization (15%), RAG & Knowledge (10%), Tools (20%)
 
