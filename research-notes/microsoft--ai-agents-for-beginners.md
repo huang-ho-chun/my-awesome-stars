@@ -120,6 +120,6 @@ confidence: 中
 
 </details>
 
-[課程更新紀錄](https://github.com/microsoft/ai-agents-for-beginners/blob/main/CHANGELOG.md) · [MIT 授權](https://github.com/microsoft/ai-agents-for-beginners/blob/main/LICENSE) · [查核版本 645f056](https://github.com/microsoft/ai-agents-for-beginners/tree/645f056ee3d15485211d1a0347d233931f35356b)
+[課程更新紀錄](https://github.com/microsoft/ai-agents-for-beginners/blob/main/CHANGELOG.md) · [查核版本 645f056](https://github.com/microsoft/ai-agents-for-beginners/tree/645f056ee3d15485211d1a0347d233931f35356b)
 
 依官方課綱與繁中講義整理，未執行程式範例或測試雲端服務。

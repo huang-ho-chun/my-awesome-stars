@@ -45,17 +45,16 @@ windows_bundle_license: GPL-3.0-or-later
 - [05 字幕優先的整理流程](#05-字幕優先的整理流程)
 - [06 安裝與使用需求](#06-安裝與使用需求)
 - [07 維護狀態](#07-維護狀態)
-- [08 授權與隱私](#08-授權與隱私)
-- [09 替代方案](#09-替代方案)
-- [10 個人應用價值](#10-個人應用價值)
-- [11 Codex 整合](#11-codex-整合)
-- [12 研究結論](#12-研究結論)
+- [08 替代方案](#08-替代方案)
+- [09 個人應用價值](#09-個人應用價值)
+- [10 Codex 整合](#10-codex-整合)
+- [11 研究結論](#11-研究結論)
 
 </details>
 
 ## 01. 專案概覽
 
-[yt-dlp](https://github.com/yt-dlp/yt-dlp) 是跨平台命令列工具，可查詢受支援網站的影音格式、字幕與作品資訊，依需求保存影片、音訊、字幕或縮圖。適合把同一套整理規則重複套用在多支影片上。若只想貼網址按按鈕，可以先看第 9 節的網頁介面。
+[yt-dlp](https://github.com/yt-dlp/yt-dlp) 是跨平台命令列工具，可查詢受支援網站的影音格式、字幕與作品資訊，依需求保存影片、音訊、字幕或縮圖。適合把同一套整理規則重複套用在多支影片上。若只想貼網址按按鈕，可以先看第 8 節的網頁介面。
 
 ## 02. 專案背景與定位
 
@@ -111,11 +110,7 @@ Windows 10 以上 x64 可從[官方發行頁](https://github.com/yt-dlp/yt-dlp/r
 
 [2026.12.12 版](https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12) 修正了 YouTube 與多個網站的擷取問題。網站變更可能讓原本可用的流程失效。若同一來源突然整批失敗，先記下工具版本並查發行紀錄，再判斷是否需要更新。
 
-## 08. 授權與隱私
-
-專案採 [Unlicense](https://github.com/yt-dlp/yt-dlp/blob/master/LICENSE)，官方另說明 PyInstaller 封裝的組合執行檔適用 GPLv3+。影片和字幕的使用權要另外確認，也要遵守來源平台條款。官方提醒 `.info.json` 可能包含個人資訊，對外分享筆記時只保留必要的公開來源欄位。
-
-## 09. 替代方案
+## 08. 替代方案
 
 | 需求 | 選擇 | 差異 |
 |---|---|---|
@@ -123,15 +118,15 @@ Windows 10 以上 x64 可從[官方發行頁](https://github.com/yt-dlp/yt-dlp/r
 | 希望用網頁貼網址 | [MeTube](https://github.com/alexta69/metube) | 自架的 yt-dlp 網頁介面，仍受相同來源支援限制 |
 | 已有音檔但沒有字幕 | [Whisper](https://github.com/openai/whisper) | 直接辨識語音，另需模型、運算時間與校對 |
 
-## 10. 個人應用價值
+## 09. 個人應用價值
 
 可以建立一份「缺字幕清單」，分開記錄查詢失敗、沒有目標語言、只有自動字幕及人工核對完成。用影片 ID 搭配原始網址管理，將下載紀錄與筆記完成狀態分開，避免漏做摘要。
 
-## 11. Codex 整合
+## 10. Codex 整合
 
 可由 Codex 呼叫命令列並讀取指定欄位，免去手工逐支改檔名。可試著要求「只列字幕種類與語言，先不要下載影音，查詢失敗就保留錯誤。取得授權字幕後，再標出必須回看畫面的段落和時間碼。」此為流程構想，尚未測試實際連線。
 
-## 12. 研究結論
+## 11. 研究結論
 
 **常整理影音筆記就值得優先試。** 字幕優先能減少不必要的影音保存，固定 ID 也便於補件。扣分在於網站相容性會變動，初次設定多一項執行環境，且自動字幕需人工抽查。
 
@@ -159,6 +154,6 @@ Windows 10 以上 x64 可從[官方發行頁](https://github.com/yt-dlp/yt-dlp/r
 
 - [官方 README 與安裝方式](https://github.com/yt-dlp/yt-dlp#installation)
 - [官方字幕選項](https://github.com/yt-dlp/yt-dlp#subtitle-options)與[輸出檔名模板](https://github.com/yt-dlp/yt-dlp#output-template)
-- [官方 EJS 說明](https://github.com/yt-dlp/yt-dlp/wiki/EJS)與[不同發行檔的授權](https://github.com/yt-dlp/yt-dlp#licensing)
+- [官方 EJS 說明](https://github.com/yt-dlp/yt-dlp/wiki/EJS)
 
 查核於 2026-12-16 · [專案快照 484e9d2](https://github.com/yt-dlp/yt-dlp/tree/484e9d210aa1133f5dd59c27276526089cdf71c2) · [返回分類清單](../README.md)

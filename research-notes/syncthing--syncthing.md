@@ -45,11 +45,10 @@ confidence: 中
 - [05 使用流程](#05-使用流程)
 - [06 安裝與使用需求](#06-安裝與使用需求)
 - [07 維護狀態](#07-維護狀態)
-- [08 授權與風險](#08-授權與風險)
-- [09 替代方案](#09-替代方案)
-- [10 個人應用價值](#10-個人應用價值)
-- [11 Codex 整合潛力](#11-codex-整合潛力)
-- [12 研究結論](#12-研究結論)
+- [08 替代方案](#08-替代方案)
+- [09 個人應用價值](#09-個人應用價值)
+- [10 Codex 整合潛力](#10-codex-整合潛力)
+- [11 研究結論](#11-研究結論)
 
 </details>
 
@@ -88,30 +87,26 @@ Syncthing 在兩台以上裝置的背景執行，持續比對指定資料夾。�
 
 [官方下載頁](https://syncthing.net/downloads/)提供 Windows、macOS 與 Linux 版本。一般 Windows 電腦可選 Intel/AMD 64 位元，Arm 裝置另有對應版本。想用安裝精靈可看下載頁列出的社群整合工具 Syncthing Windows Setup。基本版已有網頁管理介面，無須額外部署 Docker。
 
+兩台裝置無法直連時可透過[中繼站](https://docs.syncthing.net/users/relaying.html)傳輸。若要練習還原桌機刪掉的檔案，先在筆電端為測試資料夾啟用[簡易版本控制](https://docs.syncthing.net/users/versioning.html)。它保留的是被遠端變更取代或刪除的本機舊檔。
+
 ## 07. 維護狀態
 
 [2026 年 12 月 14 日的專案紀錄](https://github.com/syncthing/syncthing/commit/f685b987280a4f07578ace610671947b80dd022d)仍有文件與翻譯維護。官方提供簽署過的發行檔，部分套件管道會停用內建自動升級。若選用社群安裝程式，後續也要留意該工具的更新說明。
 
-## 08. 授權與風險
-
-主程式採 [MPL-2.0](https://github.com/syncthing/syncthing/blob/main/LICENSE)。無法直連時可能經過[中繼站](https://docs.syncthing.net/users/relaying.html)，內容仍端對端加密，但中繼站可見連線資訊，速度也可能下降。
-
-最需要留意的是刪除與覆寫。[檔案版本控制](https://docs.syncthing.net/users/versioning.html)須按裝置和資料夾啟用，保留的是遠端更新導致本機被換掉的舊檔。想找回桌機誤改前的內容，可先在筆電端啟用簡易版本控制。重要資料仍需另做獨立備份。
-
-## 09. 替代方案
+## 08. 替代方案
 
 - 主要同步 Obsidian 筆記，想在筆記內查看修訂紀錄，可比較付費的 [Obsidian Sync](https://obsidian.md/sync)。
 - 需要記錄「為什麼改這一版」，可沿用 [Git 提交紀錄](https://git-scm.com/docs/git-commit)。想讓一般檔案自動跟著更新，再考慮 Syncthing。
 
-## 10. 個人應用價值
+## 09. 個人應用價值
 
 若筆記庫已有 Git 或其他同步流程，建議保留原本的管理方式，改把需要跨裝置閱讀的文章與附件複製到獨立的分享資料夾。避免兩個工具同時改寫同一批檔案，也能減少快取與個人設定跟著移動。
 
-## 11. Codex 整合潛力
+## 10. Codex 整合潛力
 
 可以讓 Codex 在共享資料夾外先整理完摘要，完成後才輸出，再用官方的 [REST 資料夾狀態查詢](https://docs.syncthing.net/rest/db-status-get.html)檢查本機狀態。若兩端同時修改檔案，可能產生 [sync-conflict 副本](https://docs.syncthing.net/users/syncing.html)。可讓 Codex 只列出差異供人判斷，保留兩份內容。這是整合構想，尚未串接。
 
-## 12. 研究結論
+## 11. 研究結論
 
 **經常跨裝置取用資料時值得試。** 加分在可限制分享範圍、設定方向且不用租用雲端空間。扣分在配對、維護及衝突處理都要自己負責。
 

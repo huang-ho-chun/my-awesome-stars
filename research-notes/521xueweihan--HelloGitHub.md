@@ -43,11 +43,10 @@ confidence: 中
 - [05 一次只留一個候選](#05-一次只留一個候選)
 - [06 如何開始與使用成本](#06-如何開始與使用成本)
 - [07 如何看待更新頻率](#07-如何看待更新頻率)
-- [08 授權與內容引用](#08-授權與內容引用)
-- [09 何時改用其他入口](#09-何時改用其他入口)
-- [10 一個可以立刻試的整理方法](#10-一個可以立刻試的整理方法)
-- [11 如何搭配 Codex](#11-如何搭配-codex)
-- [12 研究結論](#12-研究結論)
+- [08 何時改用其他入口](#08-何時改用其他入口)
+- [09 一個可以立刻試的整理方法](#09-一個可以立刻試的整理方法)
+- [10 如何搭配 Codex](#10-如何搭配-codex)
+- [11 研究結論](#11-研究結論)
 
 </details>
 
@@ -88,27 +87,25 @@ flowchart LR
 
 Windows 一般瀏覽器即可閱讀公開文章，不需下載整個倉庫、申請 API 或準備顯示卡。網頁圖片若無法載入，可改看同一期的文字版。找繁中字詞沒有結果時，也試試簡體字、英文名或副檔名，例如找「螢幕錄影」時改搜「录屏」或 GIF。
 
+整理筆記時記下期數和原文連結，再用自己的話寫下最想驗證的功能。
+
 ## 07. 如何看待更新頻率
 
 官方說明以每月 28 日為發刊節奏。本次查核目錄可見第 128 期。月刊能反映刊出時的功能，後續改名、停止維護或改成訂閱制不一定會回寫舊文。記下期數方便回查，安裝前仍應追到原作者的版本說明。
 
-## 08. 授權與內容引用
-
-月刊 README 標示 CC BY-NC-ND 4.0。整理自己的公開筆記時，可留下期數與原文連結，再依工具的官方說明寫下自己想驗證的用途。別把整期翻譯、圖文搬運當成個人研究。收錄的各個工具有各自的授權，需分別核對。
-
-## 09. 何時改用其他入口
+## 08. 何時改用其他入口
 
 若能說出準確領域，像是「音訊轉錄」或「靜態網站」，[Awesome](https://github.com/sindresorhus/awesome) 的主題目錄方便往同類清單深入。若已知道專案名稱，直接查原作者文件更省時。HelloGitHub 的優勢在於以中文實例展現不同工具可以怎麼用。
 
-## 10. 一個可以立刻試的整理方法
+## 09. 一個可以立刻試的整理方法
 
 第 128 期的 video-shotcraft 已有[對應的研究筆記](Vincentwei1021--video-shotcraft.md)。看到這一則時可以回到原筆記，先想一個問題，例如「能不能讓我在外部剪輯軟體接手編輯？」。若筆記已有答案，就不必再次收藏。若要學寫中文介紹，也可比較月刊怎麼用一句話交代使用者和成果。
 
-## 11. 如何搭配 Codex
+## 10. 如何搭配 Codex
 
 提供特定一期連結與現有收藏清單，請 Codex 列出「已收錄、可能重複、值得另查」三組。要求每一項保留原始 GitHub 名稱和文章編號。這是用公開文件做比對，不必安裝月刊專用工具，也不用代為按 Star。
 
-## 12. 研究結論
+## 11. 研究結論
 
 **適合用來找候選，建議先讀一期。** 中文定位清楚、瀏覽成本低，也適合尋找 Python、Shell 或網頁工具的練習題材。扣分在於收錄時間與實際版本有落差，操作限制得另外查。第一次試用只需能認出一個已收藏的項目，再挑出一個能解決具體問題的新候選，就達成目的。
 
@@ -132,6 +129,6 @@ Windows 一般瀏覽器即可閱讀公開文章，不需下載整個倉庫、申
 
 ## 參考資料
 
-[官方月刊目錄與授權聲明](https://github.com/521xueweihan/HelloGitHub) · [官方網站](https://hellogithub.com/) · [第 128 期](https://github.com/521xueweihan/HelloGitHub/blob/master/content/HelloGitHub128.md) · [snow-shot](https://github.com/mg-chao/snow-shot) · [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)
+[官方月刊目錄](https://github.com/521xueweihan/HelloGitHub) · [官方網站](https://hellogithub.com/) · [第 128 期](https://github.com/521xueweihan/HelloGitHub/blob/master/content/HelloGitHub128.md) · [snow-shot](https://github.com/mg-chao/snow-shot) · [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)
 
 查核於 2026-12-16 · [專案快照 10518f5](https://github.com/521xueweihan/HelloGitHub/tree/10518f58df8ff9af85faab422975f7e124e310d9) · [返回分類清單](../README.md)

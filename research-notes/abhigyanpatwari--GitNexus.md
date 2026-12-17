@@ -1150,90 +1150,11 @@ gitnexus analyze --embeddings
 
 因此第一次測試其實可以先不要碰 embeddings，先確認 graph / MCP 是否真的有幫助。
 
----
-
-## 19. Security / Privacy
-
-這也是 GitNexus 很值得注意的地方。
-
-官方 README 強調 CLI 是 local-first：
-
-~~~text
-Source Code
-   ↓
-Local Parsing
-   ↓
-Local Knowledge Graph
-   ↓
-.gitnexus/
-~~~
-
-CLI 本身不需要把 source code 上傳到 GitNexus 的雲端服務。
-
-Web 模式也主要在 browser 中執行。
-
-這對工作 code 比較重要。
-
-但仍然需要分清楚：
-
-> **GitNexus local，不代表整個 AI Coding pipeline 都是 local。**
-
-如果最終使用：
-
-- Claude Code
-- Codex
-- Cursor
-
-那這些 Coding Agent 如何處理 source code，是另外一件事情。
-
-GitNexus 只能代表：
-
-> **建立 code graph 這一層可以 local。**
+CLI 可在本機解析專案，將知識圖譜存入 `.gitnexus/`。Web 版主要在瀏覽器內執行。若需要跨專案分析、自動重建索引、PR 審查、變更影響分析或自動更新 Wiki，可另比較企業版的雲端與自架方案。
 
 ---
 
-## 20. License：這是很重要的限制
-
-GitNexus OSS 版本目前採：
-
-**PolyForm Noncommercial 1.0.0**
-
-這不是 MIT，也不是 Apache 2.0。
-
-也就是：
-
-> **不能直接把「開源」理解成「公司裡隨便正式部署都沒問題」。**
-
-官方另外提供：
-
-- Enterprise SaaS
-- Self-hosted Enterprise
-- Commercial license
-
-Enterprise 還包含：
-
-- PR Review
-- Automated blast radius analysis
-- Auto-updating Code Wiki
-- Auto-reindexing
-- Multi-repo support
-- 額外語言與 Enterprise support
-
-所以如果只是：
-
-> 個人研究 / 個人專案
-
-比較單純。
-
-但如果要：
-
-> 公司正式導入
-
-第一件事情不是技術，而是要先確認授權。
-
----
-
-## 21. Wiki 與 OpenKB / Obsidian LLM Wiki 的差異
+## 19. Wiki 與 OpenKB / Obsidian LLM Wiki 的差異
 
 雖然 GitNexus 也能產生 Wiki，但它跟 OpenKB 的定位完全不同。
 
@@ -1276,7 +1197,7 @@ Obsidian Wiki
 
 ---
 
-## 22. 我會怎麼建議自己用
+## 20. 我會怎麼建議自己用
 
 不建議第一步就：
 
@@ -1322,7 +1243,7 @@ npx gitnexus setup
 
 ---
 
-## 23. 為什麼要先拿「熟悉的 repo」測？
+## 21. 為什麼要先拿「熟悉的 repo」測？
 
 因為如果直接拿陌生專案：
 
@@ -1356,7 +1277,7 @@ Python utility
 
 ---
 
-## 24. 建議測試流程
+## 22. 建議測試流程
 
 可以設計一個很簡單的 A/B 測試。
 
@@ -1407,7 +1328,7 @@ Agent + GitNexus MCP
 
 ---
 
-## 25. 哪些情況可能沒必要用？
+## 23. 哪些情況可能沒必要用？
 
 GitNexus 也不是每個 repository 都需要。
 
@@ -1465,7 +1386,7 @@ AI 修改頻率 ↑
 
 ---
 
-## 26. 對我目前最大的價值
+## 24. 對我目前最大的價值
 
 我認為最值得看的不是：
 
@@ -1515,7 +1436,7 @@ GitNexus 就是在補第三層。
 
 ---
 
-## 27. 放到目前研究過的工具裡，它在哪裡？
+## 25. 放到目前研究過的工具裡，它在哪裡？
 
 目前研究的工具可以大概分成：
 
@@ -1558,7 +1479,7 @@ GitNexus / CodeGraph 解的是：
 
 ---
 
-## 28. 它和 RRSI / SkillOpt 沒有必要直接比較
+## 26. 它和 RRSI / SkillOpt 沒有必要直接比較
 
 這點跟之前 CodeGraph 的判斷一樣。
 
@@ -1608,7 +1529,7 @@ Agent
 
 ---
 
-## 29. 值不值得研究？
+## 27. 值不值得研究？
 
 ### 結論：很適合，可以實際使用
 
@@ -1643,7 +1564,7 @@ GitNexus 的：
 
 ---
 
-## 30. 最適合我的第一個實驗
+## 28. 最適合我的第一個實驗
 
 不要一開始拿最大的公司 repo。
 
@@ -1700,7 +1621,7 @@ GitNexus 的：
 
 ---
 
-## 31. 最後判斷
+## 29. 最後判斷
 
 **GitNexus 值得實際裝一次測試。**
 

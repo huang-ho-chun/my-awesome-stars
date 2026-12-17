@@ -48,11 +48,10 @@ confidence: 中
 - [05 使用流程](#05-使用流程)
 - [06 安裝與使用需求](#06-安裝與使用需求)
 - [07 維護狀態](#07-維護狀態)
-- [08 授權與風險](#08-授權與風險)
-- [09 替代方案](#09-替代方案)
-- [10 個人應用價值](#10-個人應用價值)
-- [11 Codex 整合](#11-codex-整合)
-- [12 研究結論](#12-研究結論)
+- [08 替代方案](#08-替代方案)
+- [09 個人應用價值](#09-個人應用價值)
+- [10 Codex 整合](#10-codex-整合)
+- [11 研究結論](#11-研究結論)
 
 </details>
 
@@ -102,25 +101,19 @@ flowchart LR
 
 [PyPI 套件紀錄](https://pypi.org/project/mcp-for-blender/2.6.7/)顯示 2026 年 12 月 16 日發布 2.6.7。舊教學常寫作 `blender-mcp`，新安裝請用 `mcp-for-blender`。專案說明舊設定可繼續用，遇到功能差異先核對伺服器與附加元件版本。
 
-## 08. 授權與風險
-
-專案自 2.4.0 起採 GPL-3.0-or-later，2.3.4 及以前採 MIT。外部模型與素材另查各自條款。工具預設可在 Blender 執行 Python，建議僅限本機連線，啟用 `BLENDER_MCP_SAFE_MODE=1` 做額外檢查，且仍要保留原檔。
-
-專案預設傳送基本匿名用量資訊，另行同意後可包含提示詞和畫面。設定 `DISABLE_TELEMETRY=true` 可關閉該專案的遙測，AI 客戶端及外部服務的資料處理則需另外確認。
-
-## 09. 替代方案
+## 08. 替代方案
 
 已知單一物件要移動多少，直接在 Blender 輸入數值通常更快。只想請 AI 評論構圖，提供去識別的截圖即可。需要反覆核對場景、變更多個物件，又想保留可編輯的 3D 結果，才值得接入 MCP。
 
-## 10. 個人應用價值
+## 09. 個人應用價值
 
 剪輯影片前可先搭一組簡單的桌面或街角，保留全景、中景和特寫三個鏡位。先把預覽畫面排進時間軸，確認切換是否順暢，再決定哪些鏡頭值得精修和算圖。
 
-## 11. Codex 整合
+## 10. Codex 整合
 
 [專案的 Codex 設定](https://github.com/ahujasid/mcp-for-blender#codex)提供一般 MCP 連線及外掛兩種選擇。一般連線就能先試場景操作。若已有 Blender Skill，可把物件命名、鏡位與禁止改動的範圍寫成固定指令，執行後要求回報具體變更。
 
-## 12. 研究結論
+## 11. 研究結論
 
 **推薦先用空白場景驗收。** 讓 Codex 讀出預設物件，再複製方塊、命名並沿 X 軸移動 3 公尺。確認只增加一件物件、原方塊沒動、燈光與相機保持原樣。最後請它重新讀取尺寸與位置，對照 Blender 面板。
 
@@ -147,7 +140,6 @@ flowchart LR
 ## 參考資料
 
 - [專案說明、安裝與可用功能](https://github.com/ahujasid/mcp-for-blender)
-- [PyPI 2.6.7 發行資訊與授權](https://pypi.org/project/mcp-for-blender/2.6.7/)
-- [安全模式](https://github.com/ahujasid/mcp-for-blender#safe-mode)與[遙測設定](https://github.com/ahujasid/mcp-for-blender#telemetry-control)
+- [PyPI 2.6.7 發行資訊](https://pypi.org/project/mcp-for-blender/2.6.7/)
 
 查核於 2026-12-16 · [專案快照 4cae3ff](https://github.com/ahujasid/mcp-for-blender/tree/4cae3ff6fd797c89a04a954a27f837d7dbcebc78) · [返回分類清單](../README.md)
