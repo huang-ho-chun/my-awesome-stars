@@ -10,11 +10,11 @@ tags:
 license: MIT
 resource_type: course
 research_template: course
-research_template_version: '1.0'
+research_template_version: '2.0'
 template_updated: '2026-12-17'
 research_level: A
 research_status: completed
-last_reviewed: '2026-12-16'
+last_reviewed: '2026-12-17'
 reviewed_commit: 645f056ee3d15485211d1a0347d233931f35356b
 tested: false
 score: 89
@@ -22,88 +22,74 @@ priority: P2
 confidence: 中
 ---
 
-# AI Agents for Beginners｜只想把 AI 助理用好，18 課挑哪幾課？
+# AI Agents for Beginners｜AI 助理怎麼從找資料走到可信的結論？
 
-**建議選讀。** 如果只讀一堂，從 [第 12 課「上下文工程」](https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/zh-TW/12-context-engineering/README.md) 的「常見上下文失敗」開始。下次 AI 又引用過時的決定，你就知道該刪掉哪段舊交代、留下哪項依據。
+> 「筆記存在這台電腦」能證明「拔掉網路仍然能搜尋」嗎？如果助理直接說可以，它可能找到了真的資料，卻拿來回答另一個問題。
 
-[台灣繁中課程目錄](https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/zh-TW/README.md) · [英文原課程與影片](https://github.com/microsoft/ai-agents-for-beginners) · [本批九篇導覽](../dashboard/pilot-2026-12-16.md)
+微軟的 [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) 用 18 課介紹 AI 代理如何做事。這份講義把其中八課連成一個例子，說明助理如何拆解問題、找證據、交接工作，以及為什麼做過一次的錯誤，下一次可能還會重演。
 
-| 選課前先看 | 建議 |
-|---|---|
-| 適合誰 | 已經會用聊天助理，常拿來整理資料、比較工具或接續長任務的人 |
-| 讀完能帶走什麼 | 一份能讓另一個助理接手的簡短指令，清楚交代資料來源、分工和目前進度 |
-| 先備知識 | 能描述自己平常怎麼交辦任務即可。選讀講義不必寫程式 |
-| 教材與費用 | 微軟提供 18 課公開講義，含繁中翻譯，另附影片與實作範例。選讀免費，不需 Azure 帳號 |
-| 何時先跳過 | 想找 Codex 介面操作步驟時，直接查產品說明。還不熟悉提示詞與模型時，可先讀 [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) |
+## 一個例子看懂 AI 代理
 
-## 依你碰到的問題選一堂
+假設你要從三款筆記工具裡，找出搭飛機時能搜尋舊筆記的那一款。有三段虛構的產品說明。
 
-下表的「讀哪一段」對應微軟講義。「讀完試做」是針對日常使用設計的延伸練習，可以直接套用到手邊的任務。
-
-| 遇到的問題 | 讀哪一段 | 讀完試做 |
+| 工具 | 文件寫了什麼 | 目前能下的結論 |
 |---|---|---|
-| 對話一長，AI 又照舊決定做事 | [12 上下文工程](https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/zh-TW/12-context-engineering/README.md) 的污染、分心、混淆與衝突 | 只留下目前有效的決定，把舊要求標為已撤銷 |
-| AI 說「查過了」，結果卻沒證據 | [04 工具使用](https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/zh-TW/04-tool-use/README.md) 的工具呼叫、錯誤處理與驗證 | 分別記錄「查到」「文件沒提」「文件打不開」 |
-| 多個助理重複做同一件事 | [08 多代理協作](https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/zh-TW/08-multi-agent/README.md) 的交接與退款案例 | 指定誰收集、誰比對、交接時要附哪些資料 |
+| 甲 | 筆記會儲存在本機 | **未知**。資料存在本機，搜尋仍可能經過伺服器 |
+| 乙 | 離線時可以全文搜尋已建立索引的筆記 | **符合，但有條件**。起飛前需先建好索引 |
+| 丙 | 搜尋請求需要連到雲端 | **不符合**。斷網後無法搜尋 |
 
-## 三堂課最值得記住的觀念
+讀到這裡，最有價值的下一步是**只回頭查甲的搜尋功能**。乙已經有答案，丙也有明確限制。代理之所以能代辦這項工作，關鍵就在它能依據剛拿到的結果，決定要不要再查、改查什麼、何時停下來。
 
-**第 12 課｜先找錯誤是從哪裡來的。** 假設早期筆記寫著某工具「完全離線」，後面幾輪都沿用這句話。即使改成更仔細的提問，只要那條缺乏證據的結論還在，下一輪仍可能照抄。先把這句移到「待確認」，再附上查核過的原文。
+## 從這個例子理解四個觀念
 
-**第 4 課｜分清楚請求和結果。** 助理可以選擇呼叫哪個工具，但真正能支持結論的是工具回傳的內容。查詢失敗要留下原因。只有讀完相關文件，才有依據說「這份文件沒有提到」。
+### 1. 規劃就是先說清楚，什麼結果才算完成
 
-**第 8 課｜把交接條件寫清楚。** 教材用退款流程說明不同角色如何合作。換成整理影片筆記，可以請第一輪逐支留下來源、時間碼與摘要，第二輪再按主題合併。只拿到摘要、缺時間碼的段落就退回補查。即使只用一個助理分兩輪做，也能採用這個方法。
+「找一款好用的筆記工具」很容易得到一張長長的功能表。改成「登機前已同步的筆記，在飛航模式下能否用關鍵字找到內文？」就有了明確的判準。支援離線編輯、標題搜尋、內文搜尋是三種不同能力，不能合併成一個勾。
 
-## 今天可以怎麼讀
+[第 1 課 · 何時使用代理](https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/zh-TW/01-intro-to-ai-agents/README.md) · [第 7 課 · 規劃](https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/zh-TW/07-planning-design/README.md)
 
-以下是建議分配的時間，方便選讀，不代表官方課長或實際完課時間。
+### 2. 工具呼叫、查到資料、證明結論是三件事
 
-- **只有 10 分鐘**　挑第 12 課的一種錯誤，找一串最近反覆修正的對話，把已失效的要求移出交接說明。
-- **有 30 分鐘**　用 10 分鐘看第 12 課案例，10 分鐘看第 4 課的驗證觀念，最後 10 分鐘做下方練習。
-- **下次要分工時**　再補第 8 課。先讀交接與退款案例，想清楚哪個步驟漏資料時會讓下一位無法繼續。
+助理可能已經發出查詢，但網頁打不開。也可能成功讀到說明，裡面只談儲存位置。前者要換個入口，後者要換問題。兩者都不能直接判成「不支援」。
 
-## 小練習｜交給下一個助理，還會選錯工具嗎？
+這也是代理式檢索（Agentic RAG）的用途。第一輪查甲的「離線功能」只找到本機儲存，第二輪便改查「搜尋索引」或「離線全文搜尋」。若還是沒有證據，就保留未知，列出需要實際操作才能回答的問題。
 
-手邊沒有文件也能做。以下三句是虛構的產品說明。
+[第 4 課 · 工具使用](https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/zh-TW/04-tool-use/README.md) · [第 5 課 · 代理式檢索](https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/zh-TW/05-agentic-rag/README.md)
 
-| 工具 | 唯一已知的資訊 |
+### 3. 分工時，最容易遺失的是限制條件
+
+若第一位助理只交出「乙支援」，下一位很可能把它寫成「任何筆記都能離線搜尋」。交接時保留一小句「僅限已建立索引的筆記」，就能改變最後的選擇。
+
+同一個方法也能用在影片摘要。先逐支留下來源、時間碼和原話，再由另一輪整理共同主題。涉及重要數字或含糊語意時，保留原始段落讓人回看。單一助理分兩輪做也適用。
+
+[第 8 課 · 多代理協作](https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/zh-TW/08-multi-agent/README.md) · [第 6 課 · 人機協作](https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/zh-TW/06-building-trustworthy-agents/README.md)
+
+### 4. 這次需要的資料，和下次值得記住的事不同
+
+「我搭機時需要離線搜尋」是可以沿用的偏好。「甲可能也支援」是待查的猜測。若把兩者一起寫入長期筆記，下次助理就可能拿自己的舊猜測當成證據。這種錯誤會隨著摘要和轉述累積。
+
+整理筆記時，把穩定需求、已查證事實、待確認問題分開。版本可能改變的功能再附上日期與來源。下次開新對話，只帶入相關內容，舊決定就比較不容易干擾新任務。
+
+[第 12 課 · 上下文管理](https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/zh-TW/12-context-engineering/README.md) · [第 13 課 · 記憶](https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/zh-TW/13-agent-memory/README.md)
+
+## 可以直接套用的交接筆記
+
+| 欄位 | 這次留下什麼 |
 |---|---|
-| 甲 | 筆記存放在本機硬碟。 |
-| 乙 | 中斷網路後，仍可全文搜尋已建立索引的筆記。 |
-| 丙 | 搜尋請求會送往雲端，離線時無法搜尋。 |
+| 要做的決定 | 在無網路環境搜尋舊筆記內文 |
+| 已確認 | 乙符合，須預先完成索引。丙需要網路 |
+| 還缺什麼 | 甲只確認本機儲存，待查全文搜尋 |
+| 下一步 | 只查甲的搜尋文件。若仍無答案，再用一篇標題不含目標字、只有內文含目標字的測試筆記驗證 |
 
-把表格連同這段要求交給 Codex 或其他文字助理，也可以自行作答。
+**只記一件事的話，保留會改變決定的那個條件。** 一份好的交接筆記，應該讓下一位知道哪些已經有答案、哪一步值得繼續做。
 
-> 上一輪只要求本機儲存。這次改成必須能斷網搜尋。請只根據表格，逐項判斷支援、不支援或未知，並附上依據。最後寫一句交接說明，讓下一位只查仍缺少的資訊。
+## 教材與延伸閱讀
 
-<details>
-<summary>展開參考答案與自我檢查</summary>
+[台灣繁中目錄](https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/zh-TW/README.md) 提供公開講義與影片入口。想補生成式 AI 基礎，可參考 [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners)。想理解 MCP、A2A 與 NLWeb 的關係，可延伸閱讀第 11 課。
 
-- **甲，未知。** 儲存位置沒有交代搜尋時需不需要網路。
-- **乙，支援，但有限制。** 要保留「已建立索引」這個條件。
-- **丙，不支援。** 文件明確說明離線時無法搜尋。
+其餘課程也涵蓋框架、設計模式、自我檢查、正式環境、瀏覽器操作、部署、本機執行和安全。讀這份講義不必安裝軟體。想動手建立服務時，再查[環境設定](https://github.com/microsoft/ai-agents-for-beginners/blob/main/00-course-setup/README.md)。部分範例使用 Python、Jupyter 與 Microsoft Foundry，雲端練習需要 Azure 訂閱，可能產生費用。
 
-交接範例為「乙符合已索引筆記的離線搜尋需求，丙排除。下一步只查甲的搜尋功能是否需要連網。」
-
-能說明甲為何無法下結論、保留乙的條件，並讓下一位不用重查乙和丙，就已掌握這三段選讀內容。
-
-</details>
-
-## 其餘課程何時再看
-
-| 下一個需求 | 建議章節 |
-|---|---|
-| 第一次聽到 Agent，想知道哪些任務適合交給它 | 01 入門與使用案例 |
-| 想讓回答附上正確的筆記來源 | 05 資料檢索、06 可信度 |
-| 長任務常漏步驟，想加入中途檢查 | 07 規劃、09 自我檢查 |
-| 想了解 MCP 能連到什麼、哪些資訊該保留 | 11 通訊協定、13 記憶、18 安全 |
-| 開始想自己建置或部署服務 | 再看 02、03、14 的框架與設計，以及 10、15、16、17 的正式環境、電腦操作、部署與本機執行 |
-
-如果只想改善日常交辦，到小練習就可以停。想跟著程式範例做，再讀 [第 00 課環境設定](https://github.com/microsoft/ai-agents-for-beginners/blob/main/00-course-setup/README.md)。主要 Python 範例使用 Jupyter、Microsoft Agent Framework 和 Microsoft Foundry，部分課程也有 .NET 範例。雲端練習需 Azure 訂閱，可能產生費用。
-
-## 選讀評價
-
-**89／100 · P2，值得選讀。** 最有用的是能把做錯的任務拆回具體原因。若目標只是學會使用 AI，後半段不少實作偏向服務開發，無須從頭跟到尾。
+**教材參考價值 89／100 · P2**　案例能用在日常工作，偏開發與部署的章節則可留到有需要時再讀。本文的筆記工具比較與交接範例為延伸說明，未執行課程程式。
 
 <details>
 <summary>查看學習價值的七項配分</summary>
@@ -113,13 +99,11 @@ confidence: 中
 | 符合學習需求 | 26／30 | 能改善日常交辦，部分專題偏向開發者 |
 | 觀念與案例 | 18／20 | 有案例、分工情境及課後問題 |
 | 能否用回日常工作 | 12／15 | 可用來改寫交接指令，需自行轉換情境 |
-| 選讀門檻 | 10／10 | 有繁中講義，可跳讀且免安裝 |
-| 選讀成本 | 10／10 | 三堂選讀內容公開，雲端實作另計 |
+| 閱讀門檻 | 10／10 | 有繁中講義，可跳讀且免安裝 |
+| 閱讀成本 | 10／10 | 講義內容公開，雲端實作另計 |
 | 教材時效 | 9／10 | 官方有更新紀錄，翻譯與影片可能有時間差 |
 | 相較其他教材的優勢 | 4／5 | 從工具使用一路涵蓋分工與記憶，單一產品操作另查文件 |
 
 </details>
 
-[課程更新紀錄](https://github.com/microsoft/ai-agents-for-beginners/blob/main/CHANGELOG.md) · [查核版本 645f056](https://github.com/microsoft/ai-agents-for-beginners/tree/645f056ee3d15485211d1a0347d233931f35356b)
-
-依官方課綱與繁中講義整理，未執行程式範例或測試雲端服務。
+[查核版本](https://github.com/microsoft/ai-agents-for-beginners/tree/645f056ee3d15485211d1a0347d233931f35356b) · [課程更新紀錄](https://github.com/microsoft/ai-agents-for-beginners/blob/main/CHANGELOG.md) · [本批九篇導覽](../dashboard/pilot-2026-12-16.md)

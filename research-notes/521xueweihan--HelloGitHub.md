@@ -8,10 +8,13 @@ tags:
 - 工具探索
 - 開源清單
 license: CC-BY-NC-ND-4.0
+resource_type: collection
+research_template: collection
+template_updated: '2026-12-17'
 research_template_version: '1.0'
 research_level: A
 research_status: completed
-last_reviewed: '2026-12-16'
+last_reviewed: '2026-12-17'
 reviewed_commit: 10518f58df8ff9af85faab422975f7e124e310d9
 tested: false
 score: 85
@@ -19,90 +22,65 @@ priority: P2
 confidence: 中
 ---
 
-# HelloGitHub｜用中文月刊找到下一個值得試的工具
+# HelloGitHub｜第 128 期，做教學筆記與短片值得看的 5 個資源
 
-**85 / 100　·　P2　·　★★★★☆**　 [官方專案](https://github.com/521xueweihan/HelloGitHub) · [本批九篇導覽](../dashboard/pilot-2026-12-16.md)
+[本期圖文版](https://hellogithub.com/periodical/volume/128) · [本期文字版](https://github.com/521xueweihan/HelloGitHub/blob/10518f58df8ff9af85faab422975f7e124e310d9/content/HelloGitHub128.md) · [歷期目錄](https://github.com/521xueweihan/HelloGitHub#内容)
 
-上手門檻 **免安裝**　｜　維護成本 **低**　｜　文件查核可信度 **中**　｜　未實測
+**要錄下操作，先看 Snow Shot。已有教材想改成互動課程，先看 Papermorph。只想找一個能立刻預覽的特效，直接開 [pixelfx 動畫圖庫](https://patch-gg.github.io/pixelfx/)。**
 
-> 適合還不知道工具名稱、只知道自己有個問題要解決的人。先從一期找出一個候選，跟現有收藏比較，再決定值不值得多花時間。
+HelloGitHub 是中文開源月刊，收錄工具、教材、書籍和實作專案。本篇從第 128 期的 41 個項目中，挑出 5 個與筆記、影片及動畫創作有關的資源，依用途整理。另將全期名單與這份收藏庫比對，方便略過已經研究過的項目。
 
-| 想做的事 | 從哪裡開始 |
+## 從手邊的素材挑工具
+
+| 手邊有什麼 | 直接前往原專案 | 可以得到什麼 | 收藏庫狀態 |
+|---|---|---|---|
+| 一段要示範的電腦操作 | [05 · Snow Shot](https://github.com/mg-chao/snow-shot) | 長截圖、標示過的步驟圖、錄影或 GIF | 本庫未見 |
+| 一批本機 Markdown 筆記 | [06 · ArcMD](https://github.com/Ciao1019/ArcMD) | 在桌面編輯器中開啟和編修筆記 | 本庫未見 |
+| 一個缺少動態效果的遊戲畫面 | [13 · pixelfx](https://github.com/patch-gg/pixelfx) | 可換色、預覽與匯出影格圖集的像素特效 | [已有筆記](patch-gg--pixelfx.md) |
+| 一章 PDF 教材或一篇故事 | [28 · Papermorph](https://github.com/DozenTwelve/Papermorph) | 互動網頁課程，或搭配字幕的影片 | 本庫未見 |
+| 已完成的產品頁面 | [29 · video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 有分鏡與配樂的產品短片，後續還能調整鏡頭 | [已有筆記](Vincentwei1021--video-shotcraft.md) |
+
+## 三個本庫還沒收錄的候選
+
+### Snow Shot｜想省下截圖、標記、貼回筆記的時間
+
+**最值得先看。** 官方提供 Windows 和 macOS 版本。碰到很長的設定頁，可用捲動截圖保存全貌，把需要對照的區域釘在其他視窗上，再用本機 OCR 擷取選項名稱。只要交代滑鼠點哪裡，幾秒鐘的 GIF 通常比整支教學影片更好回查。
+
+先拿一頁繁中設定畫面試試。核對長截圖的接縫有沒有重複、辨識出的選項能不能直接貼進筆記。若只是偶爾截一張圖，現有截圖工具就夠用。[查看發行版本](https://github.com/mg-chao/snow-shot/releases)
+
+### Papermorph｜想把講義做成能跟著理解的內容
+
+它提供 Claude Code 與 OpenCode 的 Skill，能把教材做成帶旁白、圖解與練習的網頁，也提供影片與字幕輸出。適合處理「一張圖需要分步解釋」的內容，例如把一個流程圖拆成幾個連續動作。若只想從 PDF 找出幾句文字，先看已有的 [MarkItDown 筆記](microsoft--markitdown.md)，可以省掉製作整堂課的工作。
+
+初次評估只需一頁自製講義。最值得看的細節是旁白提到某個步驟時，畫面是否正好指向同一處，以及繁中字幕有沒有被切錯。[查看官方示例](https://github.com/DozenTwelve/Papermorph#readme)
+
+### ArcMD｜想換一個打開 Markdown 的方式
+
+這是本機 Markdown 編輯器，官方列有 Windows 版本。如果常為了看一份單獨的筆記而切換整座筆記庫，可以先用它開一個資料夾副本。挑一篇包含相對路徑圖片、表格與內部連結的文章，來回存檔一次，確認內容仍能由原編輯器讀取。
+
+若主要需求是把一篇文章交給別人校稿或列印，先比較已有的 [Arya 筆記](nicejade--markdown-online-editor.md)。兩者都能接觸 Markdown，但挑選時更重要的是你要繼續編修原檔，還是另外交付 Word 或 PDF。[查看 ArcMD 發行版本](https://github.com/Ciao1019/ArcMD/releases)
+
+## 已收藏的資源，什麼時候再打開？
+
+本期 41 個專案中，有 5 個名稱與本庫 README 的擁有者及專案名稱完全相符。上表的 pixelfx 與 video-shotcraft 已包含在這 5 個裡。
+
+| 回到原筆記 | 值得重看的時機 |
 |---|---|
-| 用圖片快速看看有哪些用途 | [第 128 期網頁版](https://hellogithub.com/periodical/volume/128) |
-| 搜尋特定字詞、保留可回查的段落 | [同一期 GitHub 文字版](https://github.com/521xueweihan/HelloGitHub/blob/master/content/HelloGitHub128.md) |
-| 找其他月份或主題 | [歷期清單](https://github.com/521xueweihan/HelloGitHub#内容) |
+| [pixelfx](patch-gg--pixelfx.md) | 已經有場景，只缺火焰、傳送門或天氣效果，先從圖庫預覽 |
+| [video-shotcraft](Vincentwei1021--video-shotcraft.md) | 已有可操作的產品頁，想把幾個功能剪成介紹短片 |
+| [Claude Code Game Studios](Donchitos--Claude-Code-Game-Studios.md) | 想把遊戲企劃、美術、實作和測試分工整理起來 |
+| [geo-sleuth](Oldcircle--geo-sleuth.md) | 想研究公開地景照片中的地形或地圖線索 |
+| [Modern Web Guidance](GoogleChrome--modern-web-guidance.md) | 要查網頁功能的瀏覽器相容性、效能或無障礙做法 |
 
-<details>
-<summary>展開文章目錄</summary>
+## 下次找資源，從哪裡開始？
 
-- [01 專案概覽](#01-專案概覽)
-- [02 為什麼值得放進收藏](#02-為什麼值得放進收藏)
-- [03 怎麼讀一則推薦](#03-怎麼讀一則推薦)
-- [04 實例：從同一期找出兩種影片工具](#04-實例從同一期找出兩種影片工具)
-- [05 一次只留一個候選](#05-一次只留一個候選)
-- [06 如何開始與使用成本](#06-如何開始與使用成本)
-- [07 如何看待更新頻率](#07-如何看待更新頻率)
-- [08 何時改用其他入口](#08-何時改用其他入口)
-- [09 一個可以立刻試的整理方法](#09-一個可以立刻試的整理方法)
-- [10 研究結論](#10-研究結論)
+- 還不知道工具叫什麼，先從 [HelloGitHub 歷期目錄](https://github.com/521xueweihan/HelloGitHub) 看圖和短介。中文搜尋沒命中時，可換成簡體字或格式名稱，例如用「录屏」或「GIF」找螢幕錄影。
+- 已經知道要查哪一類工具，改用 [Awesome 的主題索引](sindresorhus--awesome.md) 往下找，省去逐期翻閱。
+- 已經知道專案名稱，直接看原作者的文件與發行版本。月刊以每月 28 日為預定發刊日，舊文章的功能描述可能落後。
 
-</details>
+**合集參考價值 85／100 · P2**　適合從中文實例認識新工具，也能用期數回查原文。取捨在於資料分散於各期，實際支援平台與輸出品質仍需個別確認。此分數只評估月刊本身。
 
-## 01. 專案概覽
-
-HelloGitHub 以中文月刊整理開源工具、書籍、練習題材與實際專案，讀者可先看簡短介紹或畫面，再點進有興趣的原專案。它特別適合兩種場合，一是知道需求卻想不到英文搜尋詞，二是想在大量新專案裡快速發現沒見過的做法。
-
-## 02. 為什麼值得放進收藏
-
-例如要將一段網頁整理成圖文筆記，原本可能只會查「截圖」。翻閱幾則介紹後，也許會發現真正需要的是長頁擷取、離線辨識、圖片標記或把成果放進 Markdown。月刊先幫忙找到這些關鍵字，下一步搜尋就能更準確。
-
-## 03. 怎麼讀一則推薦
-
-| 看哪裡 | 取得什麼 | 還要查什麼 |
-|---|---|---|
-| 題名與一句話介紹 | 這個工具想解決什麼 | 是否符合自己的使用情境 |
-| 示意圖或動圖 | 操作方式與可能產出 | 是否需要付費服務或指定平台 |
-| 專案連結 | 找到維護者的文件 | 最新支援環境、安裝方式、授權與限制 |
-
-## 04. 實例：從同一期找出兩種影片工具
-
-第 128 期第 5 項介紹 snow-shot，第 29 項介紹 video-shotcraft。前者可以作為擷取操作畫面的候選，後者可以作為製作介紹影片的候選。先問「我缺的是錄下真實操作，還是把已有畫面編排成短片？」這個問題能直接排除一半不相干的研究工作。功能與相容性仍以各自官方文件為準。
-
-## 05. 一次只留一個候選
-
-```mermaid
-flowchart LR
-    A[選一個需求] --> B[月刊中挑兩個候選]
-    B --> C[回原專案核對]
-    C --> D{收藏已有同一工具嗎}
-    D -->|有| E[打開原研究筆記]
-    D -->|沒有| F[留下一個試用問題]
-```
-
-比對時用 GitHub 的擁有者與專案名稱。月刊的外連可能經過轉址頁，直接比網址字串會漏掉已收錄的工具。名稱有變時，再用專案 ID 確認。
-
-## 06. 如何開始與使用成本
-
-Windows 一般瀏覽器即可閱讀公開文章，不需下載整個倉庫、申請 API 或準備顯示卡。網頁圖片若無法載入，可改看同一期的文字版。找繁中字詞沒有結果時，也試試簡體字、英文名或副檔名，例如找「螢幕錄影」時改搜「录屏」或 GIF。
-
-整理筆記時記下期數和原文連結，再用自己的話寫下最想驗證的功能。
-
-## 07. 如何看待更新頻率
-
-官方說明以每月 28 日為發刊節奏。本次查核目錄可見第 128 期。月刊能反映刊出時的功能，後續改名、停止維護或改成訂閱制不一定會回寫舊文。記下期數方便回查，安裝前仍應追到原作者的版本說明。
-
-## 08. 何時改用其他入口
-
-若能說出準確領域，像是「音訊轉錄」或「靜態網站」，[Awesome](https://github.com/sindresorhus/awesome) 的主題目錄方便往同類清單深入。若已知道專案名稱，直接查原作者文件更省時。HelloGitHub 的優勢在於以中文實例展現不同工具可以怎麼用。
-
-## 09. 一個可以立刻試的整理方法
-
-第 128 期的 video-shotcraft 已有[對應的研究筆記](Vincentwei1021--video-shotcraft.md)。看到這一則時可以回到原筆記，先想一個問題，例如「能不能讓我在外部剪輯軟體接手編輯？」。若筆記已有答案，就不必再次收藏。若要學寫中文介紹，也可比較月刊怎麼用一句話交代使用者和成果。
-
-## 10. 研究結論
-
-**適合用來找候選，建議先讀一期。** 中文定位清楚、瀏覽成本低，也適合尋找 Python、Shell 或網頁工具的練習題材。扣分在於收錄時間與實際版本有落差，操作限制得另外查。第一次試用只需能認出一個已收藏的項目，再挑出一個能解決具體問題的新候選，就達成目的。
+本篇依月刊及五個精選專案的官方說明整理，未安裝或測試。比對日期為 2026-12-17，範圍為本庫 README，未比對帳號即時 Stars 或更名前的別名。
 
 <details>
 <summary>查看評分依據與配分</summary>
@@ -110,20 +88,14 @@ Windows 一般瀏覽器即可閱讀公開文章，不需下載整個倉庫、申
 | 評估項目 | 得分 | 滿分 |
 |---|---:|---:|
 | 需求契合 | 25 | 30 |
-| 功能實用 | 17 | 20 |
-| 工作流程整合 | 10 | 15 |
-| 操作便利 | 10 | 10 |
-| 使用成本 | 10 | 10 |
-| 維護狀態 | 9 | 10 |
+| 精選實用性 | 17 | 20 |
+| 與現有收藏互補性 | 10 | 15 |
+| 查找便利 | 10 | 10 |
+| 閱讀成本 | 10 | 10 |
+| 更新情況 | 9 | 10 |
 | 相對優勢 | 4 | 5 |
 | **合計** | **85** | **100** |
 
-分數按本篇使用情境與公開文件估計，未做效能測試。
-
 </details>
 
-## 參考資料
-
-[官方月刊目錄](https://github.com/521xueweihan/HelloGitHub) · [官方網站](https://hellogithub.com/) · [第 128 期](https://github.com/521xueweihan/HelloGitHub/blob/master/content/HelloGitHub128.md) · [snow-shot](https://github.com/mg-chao/snow-shot) · [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)
-
-查核於 2026-12-16 · [專案快照 10518f5](https://github.com/521xueweihan/HelloGitHub/tree/10518f58df8ff9af85faab422975f7e124e310d9) · [返回分類清單](../README.md)
+[官方月刊](https://github.com/521xueweihan/HelloGitHub) · [查核版本](https://github.com/521xueweihan/HelloGitHub/tree/10518f58df8ff9af85faab422975f7e124e310d9) · [本批九篇導覽](../dashboard/pilot-2026-12-16.md)
