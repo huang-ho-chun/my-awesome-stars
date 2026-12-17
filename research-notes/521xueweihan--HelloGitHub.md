@@ -11,7 +11,7 @@ license: CC-BY-NC-ND-4.0
 resource_type: collection
 research_template: collection
 template_updated: '2026-12-17'
-research_template_version: '1.0'
+research_template_version: '2.0'
 research_level: A
 research_status: completed
 last_reviewed: '2026-12-17'
@@ -20,82 +20,202 @@ tested: false
 score: 85
 priority: P2
 confidence: 中
+item_count: 41
+issue_number: 128
 ---
 
-# HelloGitHub｜第 128 期，做教學筆記與短片值得看的 5 個資源
+# HelloGitHub｜第 128 期全 41 項資源介紹
 
-[本期圖文版](https://hellogithub.com/periodical/volume/128) · [本期文字版](https://github.com/521xueweihan/HelloGitHub/blob/10518f58df8ff9af85faab422975f7e124e310d9/content/HelloGitHub128.md) · [歷期目錄](https://github.com/521xueweihan/HelloGitHub#内容)
+[本期圖文版](https://hellogithub.com/periodical/volume/128) · [本期原文](https://github.com/521xueweihan/HelloGitHub/blob/10518f58df8ff9af85faab422975f7e124e310d9/content/HelloGitHub128.md) · [歷期目錄](https://github.com/521xueweihan/HelloGitHub#内容) · [返回九篇導覽](../dashboard/pilot-2026-12-16.md)
 
-**要錄下操作，先看 Snow Shot。已有教材想改成互動課程，先看 Papermorph。只想找一個能立刻預覽的特效，直接開 [pixelfx 動畫圖庫](https://patch-gg.github.io/pixelfx/)。**
+依照月刊原有的 11 個分類和編號排列。點選各項標題可直接前往原專案。
 
-HelloGitHub 是中文開源月刊，收錄工具、教材、書籍和實作專案。本篇從第 128 期的 41 個項目中，挑出 5 個與筆記、影片及動畫創作有關的資源，依用途整理。另將全期名單與這份收藏庫比對，方便略過已經研究過的項目。
+## C 專案
 
-## 從手邊的素材挑工具
+### 01．[astroterm](https://github.com/da-luce/astroterm)｜在終端機裡看星空
 
-| 手邊有什麼 | 直接前往原專案 | 可以得到什麼 | 收藏庫狀態 |
-|---|---|---|---|
-| 一段要示範的電腦操作 | [05 · Snow Shot](https://github.com/mg-chao/snow-shot) | 長截圖、標示過的步驟圖、錄影或 GIF | 本庫未見 |
-| 一批本機 Markdown 筆記 | [06 · ArcMD](https://github.com/Ciao1019/ArcMD) | 在桌面編輯器中開啟和編修筆記 | 本庫未見 |
-| 一個缺少動態效果的遊戲畫面 | [13 · pixelfx](https://github.com/patch-gg/pixelfx) | 可換色、預覽與匯出影格圖集的像素特效 | [已有筆記](patch-gg--pixelfx.md) |
-| 一章 PDF 教材或一篇故事 | [28 · Papermorph](https://github.com/DozenTwelve/Papermorph) | 互動網頁課程，或搭配字幕的影片 | 本庫未見 |
-| 已完成的產品頁面 | [29 · video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 有分鏡與配樂的產品短片，後續還能調整鏡頭 | [已有筆記](Vincentwei1021--video-shotcraft.md) |
+輸入觀測地點和日期，終端機裡就會出現一張用文字與符號畫成的星圖。你可以沿著星座連線認識夜空，找出月亮和行星的位置，也能把時間往前或往後調，對照不同季節的變化。想知道同一天在兩座城市仰望天空會有什麼差別，只要切換地點就能比較。
 
-## 三個本庫還沒收錄的候選
+### 02．[wireshark](https://github.com/wireshark/wireshark)｜看懂網路傳輸的過程
 
-### Snow Shot｜想省下截圖、標記、貼回筆記的時間
+當自己的電腦開啟網頁特別慢，網路分析工具可以把一次連線拆成許多帶有時間標記的資料封包。Wireshark 用顏色、篩選條件與分層欄位呈現通訊過程，也能開啟先前保存的紀錄。初學者可以從公開教學範例認識網路協定，觀察一個請求送出後，經過多久才收到回應。
 
-**最值得先看。** 官方提供 Windows 和 macOS 版本。碰到很長的設定頁，可用捲動截圖保存全貌，把需要對照的區域釘在其他視窗上，再用本機 OCR 擷取選項名稱。只要交代滑鼠點哪裡，幾秒鐘的 GIF 通常比整支教學影片更好回查。
+## C# 專案
 
-先拿一頁繁中設定畫面試試。核對長截圖的接縫有沒有重複、辨識出的選項能不能直接貼進筆記。若只是偶爾截一張圖，現有截圖工具就夠用。[查看發行版本](https://github.com/mg-chao/snow-shot/releases)
+### 03．[BrimDeck](https://github.com/MoFeng2223/BrimDeck)｜在 Windows 桌面查看 AI 額度
 
-### Papermorph｜想把講義做成能跟著理解的內容
+BrimDeck 在 Windows 11 螢幕上方放了一個可展開的小面板，集中顯示 Codex、Claude 和 Cursor 等工具的剩餘額度、使用量與重置時間。當你同時交辦幾件工作，也能查看哪些還在進行、哪些正在等候確認。平常收起面板就可繼續工作，需要查看進度時不必逐一打開各個服務。面板也能顯示目前播放的音樂與裝置狀態。
 
-它提供 Claude Code 與 OpenCode 的 Skill，能把教材做成帶旁白、圖解與練習的網頁，也提供影片與字幕輸出。適合處理「一張圖需要分步解釋」的內容，例如把一個流程圖拆成幾個連續動作。若只想從 PDF 找出幾句文字，先看已有的 [MarkItDown 筆記](microsoft--markitdown.md)，可以省掉製作整堂課的工作。
+### 04．[DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio)｜把圖案燒錄在光碟表面
 
-初次評估只需一頁自製講義。最值得看的細節是旁白提到某個步驟時，畫面是否正好指向同一處，以及繁中字幕有沒有被切錯。[查看官方示例](https://github.com/DozenTwelve/Papermorph#readme)
+想替紀念光碟做封面，這款工具可以利用相容光碟的記錄面，燒出肉眼看得見的圖案。你能匯入圖片、調整明暗、安排文字與圖層，先預覽中央圓孔和外圈會裁掉哪些細節。實際效果取決於光碟與燒錄設備，排版時可先用輪廓清楚、明暗反差大的圖形觀察辨識度。
 
-### ArcMD｜想換一個打開 Markdown 的方式
+## C++ 專案
 
-這是本機 Markdown 編輯器，官方列有 Windows 版本。如果常為了看一份單獨的筆記而切換整座筆記庫，可以先用它開一個資料夾副本。挑一篇包含相對路徑圖片、表格與內部連結的文章，來回存檔一次，確認內容仍能由原編輯器讀取。
+### 05．[snow-shot](https://github.com/mg-chao/snow-shot)｜長截圖、標記與螢幕錄影
 
-若主要需求是把一篇文章交給別人校稿或列印，先比較已有的 [Arya 筆記](nicejade--markdown-online-editor.md)。兩者都能接觸 Markdown，但挑選時更重要的是你要繼續編修原檔，還是另外交付 Word 或 PDF。[查看 ArcMD 發行版本](https://github.com/Ciao1019/ArcMD/releases)
+遇到一頁很長的軟體設定，可以用捲動截圖一次保留全貌，再畫上箭頭或框線，標出需要修改的位置。Snow Shot 也能把參考圖釘在其他視窗上，利用本機文字辨識擷取畫面上的選項。遇到需要示範拖曳或滑動的操作，則可錄成影片或動圖，讓觀看的人直接跟著做。
 
-## 已收藏的資源，什麼時候再打開？
+## Go 專案
 
-本期 41 個專案中，有 5 個名稱與本庫 README 的擁有者及專案名稱完全相符。上表的 pixelfx 與 video-shotcraft 已包含在這 5 個裡。
+### 06．[ArcMD](https://github.com/Ciao1019/ArcMD)｜用側邊欄整理本機 Markdown 文件
 
-| 回到原筆記 | 值得重看的時機 |
-|---|---|
-| [pixelfx](patch-gg--pixelfx.md) | 已經有場景，只缺火焰、傳送門或天氣效果，先從圖庫預覽 |
-| [video-shotcraft](Vincentwei1021--video-shotcraft.md) | 已有可操作的產品頁，想把幾個功能剪成介紹短片 |
-| [Claude Code Game Studios](Donchitos--Claude-Code-Game-Studios.md) | 想把遊戲企劃、美術、實作和測試分工整理起來 |
-| [geo-sleuth](Oldcircle--geo-sleuth.md) | 想研究公開地景照片中的地形或地圖線索 |
-| [Modern Web Guidance](GoogleChrome--modern-web-guidance.md) | 要查網頁功能的瀏覽器相容性、效能或無障礙做法 |
+ArcMD 將瀏覽器常見的直式分頁、工作空間和收藏功能帶進本機文字編輯器。處理不同主題時，可以把正在閱讀的資料與草稿分開擺放，切換工作時仍保留各自的閱讀脈絡。若手邊已有一批 Markdown 檔案，這種操作特別適合需要頻繁往返多份文件、邊對照邊修改的情境。
 
-## 下次找資源，從哪裡開始？
+### 07．[cups-web](https://github.com/hanxi/cups-web)｜從瀏覽器送出列印工作
 
-- 還不知道工具叫什麼，先從 [HelloGitHub 歷期目錄](https://github.com/521xueweihan/HelloGitHub) 看圖和短介。中文搜尋沒命中時，可換成簡體字或格式名稱，例如用「录屏」或「GIF」找螢幕錄影。
-- 已經知道要查哪一類工具，改用 [Awesome 的主題索引](sindresorhus--awesome.md) 往下找，省去逐期翻閱。
-- 已經知道專案名稱，直接看原作者的文件與發行版本。月刊以每月 28 日為預定發刊日，舊文章的功能描述可能落後。
+家裡若有一台透過 USB 連接電腦的印表機，可以透過 CUPS Web 建立網頁列印入口。其他裝置用瀏覽器上傳文件或照片，先看預覽、選擇列印設定，再送進佇列。管理者可查看列印紀錄與使用者，遇到文件一直沒印出來時，也比較容易確認工作是否已經送到伺服器。
 
-**合集參考價值 85／100 · P2**　適合從中文實例認識新工具，也能用期數回查原文。取捨在於資料分散於各期，實際支援平台與輸出品質仍需個別確認。此分數只評估月刊本身。
+### 08．[gatus](https://github.com/TwiN/gatus)｜替自架服務製作狀態頁
 
-本篇依月刊及五個精選專案的官方說明整理，未安裝或測試。比對日期為 2026-12-17，範圍為本庫 README，未比對帳號即時 Stars 或更名前的別名。
+網站打得開，裡面的查詢功能卻可能已經失效。Gatus 可以定期檢查服務回應、等待時間、傳回的文字和憑證到期日，並將結果整理成狀態頁。舉例來說，家中同時有相簿和筆記服務時，可以分別設定正常條件，出現異常再透過通知得知是哪一個服務需要處理。
 
-<details>
-<summary>查看評分依據與配分</summary>
+### 09．[motty](https://github.com/t8y2/motty)｜把遠端終端機與檔案放在同一個視窗
 
-| 評估項目 | 得分 | 滿分 |
-|---|---:|---:|
-| 需求契合 | 25 | 30 |
-| 精選實用性 | 17 | 20 |
-| 與現有收藏互補性 | 10 | 15 |
-| 查找便利 | 10 | 10 |
-| 閱讀成本 | 10 | 10 |
-| 更新情況 | 9 | 10 |
-| 相對優勢 | 4 | 5 |
-| **合計** | **85** | **100** |
+管理多台自己的電腦或伺服器時，經常需要一邊看執行紀錄，一邊找設定檔。Motty 把 SSH 終端機、遠端檔案面板、連接埠轉送和遠端桌面整合在一起，另有可協助解讀終端機內容的助理。既有的連線清單也能從多種常見工具匯入，減少換軟體時逐筆重建設定的工作。
 
-</details>
+### 10．[mygo](https://github.com/egoist/mygo)｜把網頁或原生介面做成桌面應用程式
 
-[官方月刊](https://github.com/521xueweihan/HelloGitHub) · [查核版本](https://github.com/521xueweihan/HelloGitHub/tree/10518f58df8ff9af85faab422975f7e124e310d9) · [本批九篇導覽](../dashboard/pilot-2026-12-16.md)
+MyGo 提供兩種建立桌面視窗的方式，可以沿用既有網頁，也可以使用作業系統的原生控制項，兩者還能在同一套應用程式中搭配。例如將原本只能在瀏覽器使用的個人工具改成桌面程式，就能加入系統匣圖示、全域快捷鍵與更新功能。使用者看到的成果是能獨立開啟的應用程式。
+
+## JavaScript 專案
+
+### 11．[canvas-ui](https://github.com/DavidHDev/canvas-ui)｜替網頁加入互動視覺效果
+
+這套元件庫能在網頁上呈現流體、玻璃折射、粒子與立體場景。它特別處理了動畫和原有介面的互動，讓使用者觀看特效時仍能選取文字或點擊連結。例如作品集首頁可以讓背景跟著滑鼠移動，前方的作品標題、介紹與導覽按鈕依舊保留原有用途。
+
+### 12．[ForesightJS](https://github.com/spaansba/ForesightJS)｜在點擊前預先載入下一頁
+
+當游標朝某張文章卡片移動時，ForesightJS 會根據移動方向推測接下來可能點擊的連結，讓網站提早準備內容。使用者透過鍵盤選取連結或拿手機瀏覽時，也能採用相應的觸發條件。這種方式能縮短點擊後的等待時間，實際效果要連同多載入了多少沒用到的資料一起看。
+
+### 13．[pixelfx](https://github.com/patch-gg/pixelfx)｜可預覽與換色的像素動畫圖庫
+
+圖庫收錄火焰、爆炸、魔法、天氣和角色動作等像素動畫。打開展示頁就能觀察每種效果的節奏，替換配色或左右翻轉，再將連續畫面匯出成一張影格圖集。製作遊戲時，可以先比較幾種擊中效果在小尺寸下是否看得清楚，再把選定的影格放進遊戲引擎播放。
+
+### 14．[velxio](https://github.com/davidmonterocrespo24/velxio)｜在瀏覽器模擬開發板與電子電路
+
+學電子電路時，可以先在 Velxio 的畫面上擺放開發板、按鈕與燈號，連接線路後執行範例，看看按下按鈕時發生什麼事。它支援 Arduino、ESP32 等多種開發板，也提供序列監視器和示波器。即使手邊還沒有實體零件，也能先觀察接線方式與訊號變化之間的關係。還能反覆改動同一組線路，對照前後的結果。
+
+### 15．[web-ocean](https://github.com/Noniv/web-ocean)｜在瀏覽器即時觀察海浪與光線
+
+web-ocean 用瀏覽器的圖形運算能力模擬海面起伏、白色浪花、陽光反射和日落雲層。移動視角時，近處的波紋和遠方海平線會呈現不同的明暗與層次。做場景設計時，可以固定鏡位只改風浪，或固定海況只改光線，觀察哪些變化會讓同一片海顯得平靜或洶湧。
+
+## Python 專案
+
+### 16．[auto-ontology](https://github.com/NVIDIA/auto-ontology)｜替資料庫建立共用的名詞解釋
+
+同一家公司裡，「營收」可能指已成立的訂單金額，也可能只計算已收款的部分。Auto Ontology 會整理資料表之間的關係，把常用名詞、欄位和計算規則對應起來，讓人員檢查及修正。之後用一般語句提問時，便能回頭確認答案用了哪些資料，以及採用哪一種計算方式。
+
+### 17．[kornia](https://github.com/kornia/kornia)｜批次處理影像與比對畫面特徵
+
+Kornia 是一套以 PyTorch 為基礎的電腦視覺工具，能對一批影像進行濾鏡處理、幾何變形、邊緣偵測與特徵比對。例如同一棟建築有兩張角度不同的照片，可以找出兩張圖中相互對應的窗框或牆角，作為後續對齊的依據。它主要供影像處理流程使用，操作上需要搭配程式環境。
+
+### 18．[phone-harness](https://github.com/phone-harness/phone-harness)｜讓 AI 助理操作實體手機
+
+phone-harness 讓電腦上的助理讀取手機畫面，再依照畫面進行點按、滑動與文字輸入。兩種手機使用不同的連接方式，iPhone 透過 Mac 的鏡像視窗，Android 則可經由電腦上的裝置連線工具操作。測試自己的行動應用程式時，可以用它重複走過幾個畫面，確認每一步都到達預期頁面。
+
+### 19．[trash-cli](https://github.com/andreafrancia/trash-cli)｜讓終端機也能使用資源回收筒
+
+在支援 FreeDesktop 資源回收筒規格的系統上，trash-cli 可以將指定檔案移入回收筒，並記錄原本的位置、移除時間與權限。之後能在終端機列出項目，把選定的檔案還原，或只清理放了很久的內容。整理大量轉檔產物時，可以先移走舊版本，等確認新檔完整後再清空。桌面和終端機也可以查看同一批回收項目。
+
+## Rust 專案
+
+### 20．[nectarlink](https://github.com/thtbee/nectarlink)｜讓 Android 手機與電腦交換資料
+
+NectarLink 把手機上的通知、訊息、照片、檔案和剪貼簿帶到電腦，也能鏡像手機畫面或把手機應用程式放進獨立視窗。例如在手機上拍完教材照片，可以直接傳到電腦整理，再把電腦上複製的文字貼回手機。兩端透過本機網路連接，適合在同一張桌上來回使用兩種裝置。
+
+### 21．[obscura](https://github.com/h4ckf0r0day/obscura)｜在背景開啟和輸出網頁
+
+Obscura 提供不需顯示一般瀏覽器視窗的網頁執行環境，可以載入頁面、執行其中的互動內容，再擷取畫面或輸出 PDF。製作自己的網站時，可用它為多個頁面留下同尺寸的預覽圖，方便比較改版前後的差異。它有自己的畫面繪製方式，因此成品仍要在實際讀者使用的瀏覽器核對。
+
+### 22．[oink](https://github.com/oinkvm/oink)｜讓多台電腦共用鍵盤、滑鼠與耳機
+
+Oink 可以把同一個區域網路中的 Windows 和 Mac 電腦連在一起，讓桌上的一套鍵盤與滑鼠輪流操作不同機器。除了一般的剪貼簿同步，也能在裝置間拖曳檔案，並把幾台電腦的聲音集中到一副耳機。若桌機負責處理影片、筆電負責查資料，就能少切換幾次輸入與音訊設備。
+
+### 23．[worktrunk](https://github.com/max-sixty/worktrunk)｜讓同一個專案同時保有多份工作目錄
+
+Worktrunk 協助管理 Git 的工作樹，讓不同分支各自擁有一個資料夾。假設一項工作正在改文件，另一項工作要試新版介面，兩邊可以同時進行，不必一直切換或暫存未完成的內容。它也能列出各份目錄目前的變更，方便工作結束後確認哪些成果已合併、哪些版本仍需要保留。
+
+## Skills
+
+### 24．[Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)｜把遊戲點子整理成能玩的原型
+
+Claude Code Game Studios 模擬遊戲工作室的分工，從詢問遊戲規則、整理企劃，到製作可玩的瀏覽器原型，再逐步處理美術與測試。舉例來說，設計一款解謎遊戲時，可以先讓玩家走完一個關卡，觀察操作和提示是否清楚，再把需要修改的部分交給不同角色處理。每次試玩後，都能再依照觀察結果調整規則。
+
+### 25．[geo-sleuth](https://github.com/Oldcircle/geo-sleuth)｜用地形與地圖解讀風景照片
+
+geo-sleuth 會從照片裡的山脊輪廓、橋梁、道路或陰影找線索，與地圖、地形高度及公開影像互相比對。研究公開景點的風景照時，除了查看可能的拍攝位置，還能檢查鏡頭朝向、估計誤差和支持判斷的圖像。若遠處山形相似，這些對照資料也能幫助區分不同的候選地點。
+
+### 26．[kubai-icons](https://github.com/kubai087/kubai-icons)｜製作整套風格一致的動態圖示
+
+Kubai Icons 收錄可直接瀏覽的圖示，也提供依文字描述製作同風格圖示的工具。像是資料夾展開、日曆翻頁或按鈕被按下，都能用短動畫表達狀態變化。設計一套介面時，可以一起比較線條粗細、圓角和動作幅度，再依交付需求選用網頁元件或靜態向量圖檔。
+
+### 27．[modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)｜查詢現代瀏覽器能直接支援的功能
+
+Modern Web Guidance 整理網頁新功能、瀏覽器相容性與替代做法，讓程式助理在製作網頁時有具體資料可以參考。例如想加入彈出式選單，先確認哪些瀏覽器已提供對應功能，再決定舊版瀏覽器需要怎樣的備用操作。這套資料也涵蓋效能與無障礙設計，方便檢查鍵盤操作是否完整。
+
+### 28．[Papermorph](https://github.com/DozenTwelve/Papermorph)｜將教材與故事改編成互動內容
+
+Papermorph 可以把一章 PDF 教材做成附有旁白、圖解和練習的網頁，也能把故事改編成紙偶風格的影片。教學內容會隨講解逐步呈現，章節還可輸出成影片與字幕。處理一張複雜流程圖時，可以把每個動作拆開，讓觀眾聽到某個步驟的同時，看到圖上對應位置的變化。
+
+### 29．[video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)｜把產品實際畫面編排成宣傳短片
+
+video-shotcraft 會擷取產品頁面，安排分鏡、鏡頭移動和音樂節奏，最後輸出影片。它也提供可再調整的剪輯方式，方便替換某個畫面或延長停留時間。例如介紹一款筆記工具，可以先呈現原本雜亂的資料，再切到搜尋操作，最後放大找到的段落，讓觀眾看懂功能帶來的差別。
+
+## Swift 專案
+
+### 30．[esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent)｜用開發板連接 AI 與 iPhone
+
+這個專案使用一塊 ESP32-S3 開發板接收 iPhone 投放的畫面，再以鍵盤和滑鼠的方式把操作送回手機。助理可以根據畫面判斷下一步該點哪裡，輸入文字後再查看新畫面。和透過電腦鏡像視窗操作手機的方案相比，這種做法多了一塊實體硬體，也改變了手機與助理之間的連接方式。
+
+### 31．[sill](https://github.com/Saffsanity/sill)｜從手機或平板操作 Mac 的單一視窗
+
+Sill 讓你在 iPhone 或 iPad 上查看整個 Mac 桌面，也能只顯示某一個應用程式視窗。這對螢幕較小的裝置很有幫助，例如離開書桌後只想看一份文件，就能讓文件占滿畫面，省去反覆縮放桌面的動作。操作方式包含觸控、鍵盤、觸控板與 Apple Pencil，兩端也能交換文字。同一區域網路或有線連接都能使用。
+
+### 32．[terminal-mac](https://github.com/govijr/terminal-mac)｜為自動操作準備獨立的 Mac 桌面
+
+terminal-mac 在使用 Apple 晶片的 Mac 上執行另一套虛擬的 macOS，讓助理在獨立桌面裡開啟視窗、輸入文字和查看結果。你可以從終端機觀察操作，原本桌面的滑鼠仍可繼續使用。虛擬環境有自己的檔案與帳號，測試前需要另外準備資料，也會占用主機的記憶體和儲存空間。
+
+## 人工智慧
+
+### 33．[agent-desktop](https://github.com/vercel-labs/agent-desktop)｜讓助理辨識桌面應用程式的按鈕與欄位
+
+agent-desktop 透過作業系統提供的無障礙資訊，讀取視窗裡的按鈕、選單和輸入欄位。即使視窗移動，助理仍有機會依照名稱和元件類型找到原本的操作位置。整理表單時，可以用它辨識需要填寫的欄位，再讀回填好的內容。若應用程式沒有提供完整的元件資訊，可操作範圍也會受影響。
+
+### 34．[DS-Bot](https://github.com/Fei-Craft/DS-Bot)｜在群組對話裡讓多位 AI 助理合作
+
+DS Bot 把多個有各自工作紀錄的助理放進同一個聊天環境，使用者可以分派任務、查看進度，再把結果交給其他成員。以製作每週報告為例，可以讓一位助理蒐集資料，另一位整理文件，最後由負責校對的角色列出缺漏。它提供獨立桌面應用程式，也能搭配既有的 DeepSeek Harness 環境使用。
+
+### 35．[powercontext](https://github.com/oceanbase/powercontext)｜讓不同助理接續同一個專案的工作
+
+PowerContext 提供共用的專案記憶，保存已做過的決定、仍有效的限制和目前進度。重新開啟對話或換一位助理時，可以找回相關紀錄，省去重新翻閱所有歷史訊息的時間。例如一份報告曾經改過統計方式，後續整理的人就能查到改動原因，避免又沿用已經撤回的計算規則。
+
+## 其他
+
+### 36．[chimera-vocal-synth](https://github.com/jamesondh/chimera-vocal-synth)｜在瀏覽器裡模擬聲帶與口腔發聲
+
+CHIMERA 用物理模型模擬氣流經過聲帶、口腔、嘴唇和鼻腔時產生的聲音。你可以拖動舌頭或調整嘴形，直接聽見同一個音高如何變成不同母音。除了人聲朗讀與歌唱，也能探索口技節奏和動物叫聲。拿來做聲音教學時，可以一次只改一個部位，聽出音色改變的原因。
+
+### 37．[github-chinese](https://github.com/setube/github-chinese)｜替 GitHub 網頁加上繁體中文介面
+
+這款瀏覽器擴充功能可以把 GitHub 的導覽、按鈕與常見操作文字換成繁體或簡體中文，切換頁面時也會跟著更新。第一次找專案發行檔、瀏覽討論區或查看檔案清單時，能少花一些時間對照英文選單。介面翻譯和專案作者撰寫的說明是兩件事，閱讀外語文件時仍可能需要另外翻譯。
+
+### 38．[hop](https://github.com/Arjun-Ingole/hop)｜從 Windows 準備安裝 Linux 雙系統
+
+hop 把選擇 Linux 發行版、下載安裝映像、分配磁碟空間和設定開機選項整合在一個 Windows 應用程式裡。重新開機後，便能進入安裝流程，省去另外製作開機隨身碟的步驟。這種做法會調整實體磁碟和開機設定，如果只想短暫體驗另一套桌面，可以先了解虛擬機的方式。
+
+### 39．[OpenBot](https://github.com/ob-f/OpenBot)｜把 Android 手機變成機器小車的大腦
+
+OpenBot 利用手機現成的相機、感測器和運算能力，搭配小車底盤、馬達與控制零件，組成能觀察周圍環境的移動機器人。專案提供車體製作資料和手機應用程式，涵蓋遙控駕駛、跟隨人物與自主導航。手邊若有閒置手機，可以先從車體如何接收操作指令開始了解整個系統。
+
+### 40．[pikvm](https://github.com/pikvm/pikvm)｜透過瀏覽器查看另一台電腦的開機畫面
+
+PiKVM 利用樹莓派接收電腦的影像訊號，並把遠端傳來的鍵盤和滑鼠動作送回電腦。由於畫面來自實體輸出，就算作業系統尚未啟動，也能看到開機訊息。管理自己放在其他房間的主機時，可以先判斷它停在哪個啟動畫面，再決定是否需要到現場檢查硬體。
+
+### 41．[swarm-cursors](https://github.com/DhvanilPatel/swarm-cursors)｜讓一群游標把網頁重新畫出來
+
+Swarm Rebuild 是一款 Chrome 擴充功能，會把眼前的網頁暫時變成空白畫布，再讓多個游標分頭畫框、輸入文字、對齊物件，逐步還原原本的頁面。它把靜態版面變成一段看得見製作順序的動畫，也能自動捲動展示較長的頁面。用來錄製網站介紹時，可以呈現不同於一般捲動瀏覽的開場效果。
+
+---
+
+依第 128 期及各專案官方說明整理，未安裝或實測。
