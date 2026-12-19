@@ -192,6 +192,8 @@
 
 ## 📚 學習資源與教程
 
+[學習資源研究導覽 · 41 個入口、40 個專案](dashboard/learning.md)
+
 ### AI 基礎
 - **[30u30](https://github.com/Ojhaharsh/30u30)** - 以 30 天的閱讀筆記、Notebook、從零實作與練習，引導學習 30 篇重要 AI 論文。 (⭐ 1,066)
   - [詳細說明](research-notes/Ojhaharsh--30u30.md)
@@ -283,7 +285,7 @@
   - [詳細說明](research-notes/ai-twinkle--rlhf-book-zh-tw.md)
 - **[machine-learning-visualized](https://github.com/gavinkhung/machine-learning-visualized)** - 以互動 Notebook 展示模型訓練過程的機器學習教材。 (⭐ 1,964)
   - [詳細說明](research-notes/gavinkhung--machine-learning-visualized.md)
-- **[ai-job-search](https://github.com/MadsLorentzen/ai-job-search)** - 以 Claude Code 協助評估職缺、客製履歷與準備面試。 (⭐ 43,071)
+- **[ai-job-search](https://github.com/ai-job-search-dev/ai-job-search)** - 以 Claude Code 協助評估職缺、客製履歷與準備面試。 (⭐ 43,071)
   - [詳細說明](research-notes/MadsLorentzen--ai-job-search.md)
 
 ---

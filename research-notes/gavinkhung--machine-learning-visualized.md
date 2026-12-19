@@ -1,23 +1,53 @@
-# machine-learning-visualized｜GitHub 專案導覽
+---
+title: "Machine Learning Visualized｜7 組演算法筆記"
+repository: gavinkhung/machine-learning-visualized
+category: 學習資源與教程
+resource_type: course
+research_template: course
+research_template_version: '3.0'
+template_updated: '2026-12-18'
+last_reviewed: '2026-12-18'
+reviewed_commit: 0760b393c40eca7ab715f35b4a0e5a2e771a795b
+reviewed_readme_blob: d1e80ca67f4b32bd0f536ac7f401141ab067777b
+tested: false
+research_level: A
+research_status: completed
+lesson_count: 7
+---
 
-> 來源：[專案 README](https://github.com/gavinkhung/machine-learning-visualized/blob/HEAD/README.md)；查閱日期：2026-09-16。
+# Machine Learning Visualized｜7 組演算法筆記
 
-## 1. 這是什麼？
+[原始目錄](https://github.com/gavinkhung/machine-learning-visualized/blob/0760b393c40eca7ab715f35b4a0e5a2e771a795b/README.md) · [回學習資源導覽](../dashboard/learning.md)
 
-這是以 Jupyter Book 呈現的機器學習教材，展示模型訓練時權重與損失如何變化，也提供 Marimo 互動 Notebook。README 特別說明：這個倉庫主要負責網站組態與建置，各演算法的 Notebook 位於其他獨立倉庫，並非都直接收在這裡。主題包括神經網路、邏輯迴歸、感知器、PCA、K-means 與梯度下降。
+[線上書](https://ml-visualized.com/) · 依 README 的 Jupyter Notebooks 清單排列。各篇連到作者另行維護的教材庫。
 
-## 2. 對我有什麼用？
+## [01｜神經網路](https://github.com/gavinkhung/neural-network)
 
-你若需要把模型評估或訓練概念講給同事聽，視覺化可比公式更容易討論；也能幫你判斷「模型是否真的學到規律」。對目前以自動化測試與報告為主的工作，這比較偏補充學習材料，不是即插即用的製圖工具。
+從輸入、隱藏層到預測結果，觀察一組權重如何共同改變模型可以畫出的分界。把一次預測失誤往回追，會更容易理解為何每一層都收到不同的更新訊號。對照訓練初期和後期的圖，看看分類邊界彎曲的地方是否正好集中在容易判錯的樣本附近。
 
-## 3. 使用情境
+## [02｜自動編碼器](https://github.com/gavinkhung/autoencoder)
 
-例如讀邏輯迴歸或梯度下降範例，觀察改變權重如何影響損失與決策，再思考如果用模型分類測試失敗，如何避免只看最終準確率。可將圖像與自己的資料案例配對，寫進 Obsidian 當概念筆記；不應把教學圖直接當作生產資料的結果。
+模型先把輸入壓縮成少數特徵，再嘗試還原原本的資料。用相同樣本對照原圖與重建結果，就能理解壓縮過程保留了哪些訊息，以及為什麼重建誤差可以作為訓練目標。閱讀圖解時，可先猜猜哪些輪廓先恢復，哪些細節到最後仍然模糊，再回頭用公式確認原因。
 
-## 4. 我要怎麼用？
+## [03｜邏輯斯迴歸](https://github.com/gavinkhung/logistic-regression)
 
-最快方式是開 README 指向的線上 Jupyter Book 或各演算法倉庫。若要本機建站，先按 Usage 執行下載 Notebook 的 shell 腳本，再用 `pip install -U jupyter-book` 或 README 的 Docker Compose／Docker 選項建置，最後開生成的書站。三種建置介面擇一即可；Notebook 本體由其他倉庫取得，先確認腳本下載結果。
+這一單元把線性分數轉成介於零和一之間的預測值。可以先固定一筆資料，只改權重，看看機率如何移動，再區分模型輸出的機率與人為設定的分類門檻。可以停在一次參數更新前，預測對同一筆判錯的資料，模型愈有信心時損失是否愈大，再看接下來的視覺化結果。
 
-## 5. 值不值得研究？
+## [04｜感知器](https://github.com/gavinkhung/perceptron)
 
-可以先收藏，以後可能用到：適合學習或解釋機器學習原理；目前工作沒有明確模型訓練需求時優先度不高。
+感知器用一條線或一個平面分開兩種樣本，遇到判斷錯誤時才修正參數。從圖上追蹤一次修正前後的差別，能直接連結代數式中的正負號和分界移動的方向。對照訓練初期和後期的圖，看看若兩群樣本彼此交錯，分界會不會持續來回移動。
+
+## [05｜主成分分析](https://github.com/gavinkhung/pca)
+
+主成分分析尋找資料變化較大的方向，再把每筆資料投影到選出的座標軸上。挑一群斜向分布的點，想像只能保留一個座標，就能看出旋轉座標軸和直接刪掉一欄的差別。閱讀圖解時，可先猜猜哪些原本相距很遠的點在投影後變得難以區分，再回頭用公式確認原因。
+
+## [06｜K 平均分群](https://github.com/gavinkhung/k-means-clustering/)
+
+這個方法交替進行兩件事，先替每個樣本找最近的中心，再用群內所有點的平均位置更新中心。圖像能幫助理解為什麼即使沒有預先提供標籤，群組仍會逐漸形成。可以停在一次參數更新前，預測哪些邊界附近的點會換組，起始中心不同是否改變最後分群，再看接下來的視覺化結果。
+
+## [07｜梯度下降](https://github.com/gavinkhung/gradient-descent)
+
+把損失函數想成有高低起伏的地形，梯度指出當下往哪個方向上升最快，訓練則朝反方向調整參數。這組筆記適合釐清步伐大小與收斂速度之間的關係。對照訓練初期和後期的圖，看看步長太大時會不會反覆越過最低點，太小又會多走多少步。
+
+
+查核於 2026-12-18 · [查核版本 0760b39](https://github.com/gavinkhung/machine-learning-visualized/tree/0760b393c40eca7ab715f35b4a0e5a2e771a795b) · 依專案文件整理，未執行範例。

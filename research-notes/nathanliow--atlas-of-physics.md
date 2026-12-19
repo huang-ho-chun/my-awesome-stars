@@ -1,41 +1,85 @@
-# Atlas of Physics｜GitHub 專案導覽
+---
+title: "Atlas of Physics｜15 章互動物理圖解"
+repository: nathanliow/atlas-of-physics
+category: 學習資源與教程
+resource_type: course
+research_template: course
+research_template_version: '3.0'
+template_updated: '2026-12-18'
+last_reviewed: '2026-12-18'
+reviewed_commit: bcd67d9b75425f4a78f5c7c1d17a2d0614727309
+reviewed_readme_blob: 85d99537cf586cae0f92e5325a5f233b92cc8174
+tested: false
+research_level: A
+research_status: completed
+lesson_count: 15
+---
 
-> 專案：https://github.com/nathanliow/atlas-of-physics
+# Atlas of Physics｜15 章互動物理圖解
 
-## 1. 這是什麼？
+[原始目錄](https://github.com/nathanliow/atlas-of-physics/blob/bcd67d9b75425f4a78f5c7c1d17a2d0614727309/README.md) · [回學習資源導覽](../dashboard/learning.md)
 
-Atlas of Physics 是以互動 3D 圖解呈現 AP Physics 1 與 AP Physics C 的開源教材。每章聚焦一種物理運動或概念，以紙張質感的立體物件、墨線、向量、座標軸和圖表呈現；捲動頁面會推進章節與鏡頭，滑鼠停留可高亮物件，點擊則能把向量、圖表等內容拆解成分量、斜率或面積。
+[專案說明](https://github.com/nathanliow/atlas-of-physics#readme)列出 15 章。以下連至各章教材目錄，問題為延伸示例。開啟互動書後用方向鍵換頁，點圖解查看分量，按 Esc 收回。
 
-教材涵蓋運動學、牛頓力學、圓周運動、能量、動量、振盪、轉動、流體，以及 AP Physics C 的靜電、高斯定律、電位、電容、電路、磁學與電磁感應。每章還包含 AP 類型練習題、解答說明與跨章概念連結。
+## [第 1 章｜運動學](https://github.com/nathanliow/atlas-of-physics/tree/bcd67d9b75425f4a78f5c7c1d17a2d0614727309/kinematics)
 
-## 2. 對我有什麼用？
+從向上拋球與拋體運動讀懂位置、速度和加速度。球到最高點時，鉛直速度暫時等於零，重力仍讓速度繼續改變。先並排畫出位置、速度與加速度三張預測圖，再對照圖解思考，位置曲線的斜率何時改變正負號，速度圖下方帶正負號的面積又代表什麼？
 
-- 用可操作的 3D 物件和向量理解抽象物理概念，而不只閱讀公式與靜態圖。
-- 將運動、力、能量、圖表與方程式放在同一頁面觀察其關係。
-- 透過選擇題、解答與跨章比較進行 AP Physics 1 或 AP Physics C 複習。
-- 參考如何把教科書內容設計成捲動敘事、互動拆解與手機友善頁面。
-- 對建立教育型互動網頁的人，可作為 three.js 圖解、章節模型驗證與 UI 測試的完整案例。
+## [第 2 章｜牛頓運動定律](https://github.com/nathanliow/atlas-of-physics/tree/bcd67d9b75425f4a78f5c7c1d17a2d0614727309/newton)
 
-## 3. 使用情境
+先圈出要研究的物體，再逐一辨認外力。沿著選好的座標軸分解各個力，能從合力預測速度如何改變。閱讀時可以用一個問題檢查方向和大小的判斷。車子向右移動卻正在減速，合力應該往哪裡，若所有外力互相抵銷，車子會不會立刻停止？
 
-- 學習拋體運動時，同時查看物體軌跡、速度／加速度向量和相關圖表。
-- 複習牛頓力學、能量、動量或轉動等 AP Physics 1 單元。
-- 複習靜電、電路、磁學與電磁感應等 AP Physics C E&M 主題。
-- 課堂展示時，點開向量分量或圖表斜率，逐步說明物理意義。
-- 研究互動教科書如何在桌面與手機上安排圖形、文字、練習題與深層連結。
+## [第 3 章｜圓周運動](https://github.com/nathanliow/atlas-of-physics/tree/bcd67d9b75425f4a78f5c7c1d17a2d0614727309/circular)
 
-## 4. 我要怎麼用？
+物體繞圈時即使速率固定，速度方向也一直在變。把軌跡上兩處的速度箭頭放在一起，就能理解向心加速度的來源。延伸問題是，半徑不變而速率加倍時，維持圓周運動需要的向心力變成幾倍，繩子鬆開後物體朝哪個方向離開？試著用一張圖解釋理由。
 
-1. 下載 repository 後，在根目錄執行 `python3 -m http.server 8137` 或其他靜態伺服器。
-2. 開啟 `http://127.0.0.1:8137/`，從目錄選擇章節。
-3. 捲動或使用左右方向鍵翻頁；將游標停在圖形上查看高亮，點擊物件可展開拆解，按 Esc 還原。
-4. 在章節頁完成內建練習題，並使用跨章比較與 equation sheets 連結回到相關頁面。
-5. 若要執行截圖、UI、效能或頁面檢查工具，先執行 `npm install`，並提供可用的 Chrome 路徑。
+## [第 4 章｜功與能量](https://github.com/nathanliow/atlas-of-physics/tree/bcd67d9b75425f4a78f5c7c1d17a2d0614727309/energy)
 
-教材本身可由靜態伺服器開啟，但 three.js 會從 jsDelivr 載入，因此一般使用時仍需網路連線。專案採 MIT License；AP 是 College Board 的商標，此專案不代表獲其背書。
+本章用能量追蹤運動，適合處理只知道起點與終點、很難逐秒求出速度的問題。先決定系統邊界，再考慮外力做功。先畫出你的預測，再對照圖解思考，小球從同一高度沿不同的光滑軌道滑下，到達底部的速率是否相同，加入摩擦之後還能沿用哪個結論？
 
-## 5. 值不值得研究？
+## [第 5 章｜動量](https://github.com/nathanliow/atlas-of-physics/tree/bcd67d9b75425f4a78f5c7c1d17a2d0614727309/momentum)
 
-值得，特別適合偏好視覺化與操作式學習的人。它把多個 AP Physics 章節、互動圖解、練習、方程式索引與跨章類比整合成一致介面，比單一概念示範更接近完整教材。
+碰撞時間很短，接觸力卻可能變動得很快。透過衝量與動量變化的關係，可以先看整段接觸累積了多少作用。閱讀時可以用一個問題檢查方向和大小的判斷。同一顆球以相同速度被接住，手跟著往後移動時，接觸時間和平均作用力如何改變，動量改變量是否也跟著改變？
 
-如果目標只是快速查公式，傳統筆記可能更省時間；若想真正理解向量、圖表和物體運動如何互相對應，這種可拆解 3D 教材更有價值。建議先選一個熟悉章節測試互動與練習，再決定是否拿它作為長期複習或教學輔助工具。
+## [第 6 章｜振盪](https://github.com/nathanliow/atlas-of-physics/tree/bcd67d9b75425f4a78f5c7c1d17a2d0614727309/oscillations)
+
+振盪把位置、速度和回復力放在同一段週期內比較。經過平衡點和到達兩端時，各個物理量的大小會呈現不同組合。延伸問題是，理想彈簧上的物體在哪裡速率最大，何時加速度最大，若換成更大的質量，完成一次來回要多久？試著用一張圖解釋理由。
+
+## [第 7 章｜轉動](https://github.com/nathanliow/atlas-of-physics/tree/bcd67d9b75425f4a78f5c7c1d17a2d0614727309/rotation)
+
+把直線運動中的力、質量和加速度，對照到轉矩、轉動慣量和角加速度。施力的位置與方向都會影響轉動效果。先畫出你的預測，再對照圖解思考，推門時靠近鉸鏈和靠近把手有何不同，若施力方向對準轉軸，即使用力推也難以轉動的原因是什麼？
+
+## [第 8 章｜流體](https://github.com/nathanliow/atlas-of-physics/tree/bcd67d9b75425f4a78f5c7c1d17a2d0614727309/fluids)
+
+從壓力和浮力理解流體對物體的作用。適合練習把表面各處的壓力轉成有方向的力，再比較上、下表面的差異。閱讀時可以用一個問題檢查方向和大小的判斷。密閉硬盒完全浸入水中以後再往下沉，在水的密度近似不變時，表面壓力和總浮力會不會一起增加？
+
+## [第 9 章｜靜電學](https://github.com/nathanliow/atlas-of-physics/tree/bcd67d9b75425f4a78f5c7c1d17a2d0614727309/electrostatics)
+
+電荷間的作用有大小也有方向。把每個來源在觀察點造成的電場分別畫出來，再按分量相加，就能處理多個電荷。延伸問題是，兩個相同正電荷的正中間為何電場相消，若把其中一個改成負電荷，原有兩支箭頭分別如何改變？試著用一張圖解釋理由。
+
+## [第 10 章｜高斯定律](https://github.com/nathanliow/atlas-of-physics/tree/bcd67d9b75425f4a78f5c7c1d17a2d0614727309/gauss)
+
+高斯定律把封閉曲面的電通量和內部淨電荷連在一起。選擇符合對稱性的曲面，有機會把難算的電場積分簡化。先畫出你的預測，再對照圖解思考，把點電荷放在球心再逐漸移到球面附近，只要沒有穿過球面，總通量與球面各點的電場會怎麼變？
+
+## [第 11 章｜電位](https://github.com/nathanliow/atlas-of-physics/tree/bcd67d9b75425f4a78f5c7c1d17a2d0614727309/potential)
+
+用每單位電荷的位能理解電位，再從兩點的電位差討論移動電荷需要的功。要特別分辨純量與向量的相加方式。閱讀時可以用一個問題檢查方向和大小的判斷。同樣大小的一正一負兩個電荷，在中點的總電位可能為零，為什麼該處的電場卻仍指向負電荷？
+
+## [第 12 章｜電容器](https://github.com/nathanliow/atlas-of-physics/tree/bcd67d9b75425f4a78f5c7c1d17a2d0614727309/capacitors)
+
+電容描述導體在一定電位差下能分離多少電荷。分析平行板時，先辨認電池是否保持連接，才能判斷哪個量固定。延伸問題是，把極板距離加倍，在連著電池與已經拔除電池的兩種情況下，電荷量、電壓和儲存能量分別如何變化？試著用一張圖解釋理由。
+
+## [第 13 章｜電路](https://github.com/nathanliow/atlas-of-physics/tree/bcd67d9b75425f4a78f5c7c1d17a2d0614727309/circuits)
+
+沿著導線追蹤電流如何分支，再沿封閉路徑核對電位升降，能把看起來複雜的電路圖轉成幾條守恆關係。先畫出你的預測，再對照圖解思考，兩個相同電阻先串聯再並聯到相同的理想電源，通過每個電阻的電流與電源輸出的總功率各有什麼差異？
+
+## [第 14 章｜磁力與磁場](https://github.com/nathanliow/atlas-of-physics/tree/bcd67d9b75425f4a78f5c7c1d17a2d0614727309/magnetism)
+
+移動電荷在磁場中受到的力和速度、磁場方向都有關。先拆出平行與垂直磁場的速度分量，再判斷軌跡如何彎曲。閱讀時可以用一個問題檢查方向和大小的判斷。帶電粒子垂直射入均勻磁場後，為何方向持續變化而速率不變，把粒子換成相反電荷又會發生什麼？
+
+## [第 15 章｜電磁感應](https://github.com/nathanliow/atlas-of-physics/tree/bcd67d9b75425f4a78f5c7c1d17a2d0614727309/induction)
+
+本章用穿過線圈的磁通量變化來理解感應電動勢。磁場強度、線圈面積和朝向都有可能影響磁通量。延伸問題是，磁鐵靠近、停住和遠離線圈時，哪段時間有感應電流，方向何時反轉，怎樣用楞次定律檢查預測？試著用一張圖解釋理由。
+
+
+查核於 2026-12-18 · [查核版本 bcd67d9](https://github.com/nathanliow/atlas-of-physics/tree/bcd67d9b75425f4a78f5c7c1d17a2d0614727309) · 依專案文件整理，未執行範例。
