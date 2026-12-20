@@ -431,6 +431,8 @@
 
 ## 💻 開發工具與效率
 
+[開發工具與效率研究導覽 · 23 個專案](dashboard/dev.md)
+
 ### 代碼審查與質量
 - **[fast-anything](https://github.com/EL4CTEO/fast-anything)** - 找出程式效能瓶頸，讓 Coding Agent 將適合的函式移植到 Rust，並重播原始呼叫來核對結果。 (⭐ 5,230)
   - [詳細說明](research-notes/EL4CTEO--fast-anything.md)

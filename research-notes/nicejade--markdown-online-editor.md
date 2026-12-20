@@ -12,12 +12,12 @@ license: MIT
 resource_type: tool
 research_template: tool
 research_template_version: '2.0'
-template_updated: '2026-12-18'
+template_updated: '2026-12-20'
 feature_count: 23
 research_level: A
 research_status: completed
-last_reviewed: '2026-12-17'
-reviewed_commit: 372f547a1a3ef8ffff8e41a33c3dc51d62218f39
+last_reviewed: '2026-12-20'
+reviewed_commit: 411c3234d1fa0e586148781fe7d88baf7215d93f
 tested: false
 score: 72
 priority: P3
@@ -26,7 +26,7 @@ confidence: 中
 
 # Arya｜把 Markdown 草稿排成可分享的 PDF 和 Word 文件
 
-**72 / 100　·　P3　·　★★★☆☆**　 [官方專案](https://github.com/nicejade/markdown-online-editor) · [本批九篇導覽](../dashboard/pilot-2026-12-16.md)
+**72 / 100　·　P3　·　★★★☆☆**　 [官方專案](https://github.com/nicejade/markdown-online-editor) · [分類導覽](../dashboard/dev.md) · [試跑導覽](../dashboard/pilot-2026-12-16.md)
 
 上手門檻 **免安裝**　｜　維護成本 **低**　｜　文件查核可信度 **中**　｜　未實測
 
@@ -72,7 +72,7 @@ confidence: 中
 | 中文 | 官方使用說明為簡體中文。繁體中文介面、輸出字型與換行尚未驗證 |
 | 離線 | 線上版先連網開啟。可自行部署，但未確認網路中斷後所有圖表、字型與影音仍可使用 |
 | 硬體 | 官方未列最低記憶體或 GPU 門檻。長篇圖文匯出能力待測 |
-| 維護 | [2026-07-27 的紀錄](https://github.com/nicejade/markdown-online-editor/commit/d2cb3618c22843a146372d7bac20746218c30d39)包含介面調整。[2026-12-16 快照 372f547](https://github.com/nicejade/markdown-online-editor/commit/372f547a1a3ef8ffff8e41a33c3dc51d62218f39)只更新收藏趨勢圖，無法據此判斷匯出品質。線上版與該快照是否一致尚未確認 |
+| 維護 | [2026-07-27 的紀錄](https://github.com/nicejade/markdown-online-editor/commit/d2cb3618c22843a146372d7bac20746218c30d39)包含介面調整。[2026-12-20 快照 411c323](https://github.com/nicejade/markdown-online-editor/commit/411c3234d1fa0e586148781fe7d88baf7215d93f)已核對官方功能與部署方式，匯出品質仍需實測。線上版與該快照是否一致尚未確認 |
 
 ## 02. 專案介紹
 
@@ -82,7 +82,7 @@ confidence: 中
 
 ## 03. 功能詳細介紹
 
-下列功能依據[指定版本的官方功能清單與快捷鍵說明](https://github.com/nicejade/markdown-online-editor/blob/372f547a1a3ef8ffff8e41a33c3dc51d62218f39/README.md)。範例是建議用法，未實際操作。
+下列功能依據[指定版本的官方功能清單與快捷鍵說明](https://github.com/nicejade/markdown-online-editor/blob/411c3234d1fa0e586148781fe7d88baf7215d93f/README.md)。範例是建議用法，未實際操作。
 
 ### 匯入本機 Markdown 檔
 
@@ -165,7 +165,7 @@ confidence: 中
 
 ### 投影片預覽
 
-在設定中開啟簡報預覽。用 `---` 分成橫向主題頁、`--` 分成縱向補充頁。若文件開頭有 YAML 屬性，建議先從副本移除，避免分隔線混淆。[官方說明](https://github.com/nicejade/markdown-online-editor/blob/372f547a1a3ef8ffff8e41a33c3dc51d62218f39/README.md#ppt-预览)提醒此模式無法完整呈現各種圖表，也未承諾可下載 PowerPoint 檔。
+在設定中開啟簡報預覽。用 `---` 分成橫向主題頁、`--` 分成縱向補充頁。若文件開頭有 YAML 屬性，建議先從副本移除，避免分隔線混淆。[官方說明](https://github.com/nicejade/markdown-online-editor/blob/411c3234d1fa0e586148781fe7d88baf7215d93f/README.md#ppt-预览)提醒此模式無法完整呈現各種圖表，也未承諾可下載 PowerPoint 檔。
 
 ### 匯出 PDF
 
@@ -198,7 +198,11 @@ confidence: 中
 2. 用分欄模式核對段落與圖表。若出現專用語法原文，先改成一般 Markdown，再切回所見即所得模式校稿。
 3. 分別匯出 PDF 與 Word，在實際閱讀軟體中開啟。確認繁中無缺字、表格沒被截斷、流程圖完整、連結正確，且 Word 表格可以修改。未通過的格式先不用於正式交件。
 
-**自架選項**。依[官方部署說明](https://github.com/nicejade/markdown-online-editor/blob/372f547a1a3ef8ffff8e41a33c3dc51d62218f39/README.md#如何部署)，已有 Docker 的環境可採容器或 Compose，範例將主機 8866 埠對應到容器 80 埠，再從本機瀏覽器開啟。也有 PM2、Cloudflare Pages 或 GitHub Pages 路徑。公開網站託管與本機執行的資料邊界不同，私密文件別直接拿來測。
+**自架選項**。依[官方部署說明](https://github.com/nicejade/markdown-online-editor/blob/411c3234d1fa0e586148781fe7d88baf7215d93f/README.md#如何部署)，已有 Docker 的環境可採容器或 Compose，範例將主機 8866 埠對應到容器 80 埠，再從本機瀏覽器開啟。也有 PM2、Cloudflare Pages 或 GitHub Pages 路徑。公開網站託管與本機執行的資料邊界不同，私密文件別直接拿來測。
+
+**Windows 本機預覽**。若已有 Docker，可在 PowerShell 使用 `docker run -d -p 127.0.0.1:8866:80 nicejade/markdown-online-editor:latest`，再開啟 [localhost:8866](http://localhost:8866/)。這裡將連線限於本機，映像的 latest 標籤會更新，與本篇查核的專案快照可能不同。
+
+**自行建置**。開發段落列 Node.js 16 至未滿 18，Cloudflare Pages 範例另指定 18，兩種流程的設定有差異。若只要使用編輯器，建議先選線上版或容器。需要靜態部署時，按對應段落建置後指定 `dist` 為輸出目錄，先以公開範例核對下載與圖表功能。
 
 ## 06. 替代方案比較
 
@@ -232,6 +236,6 @@ confidence: 中
 
 </details>
 
-**官方資料**　[指定版本 README](https://github.com/nicejade/markdown-online-editor/blob/372f547a1a3ef8ffff8e41a33c3dc51d62218f39/README.md) · [線上編輯器](https://markdown.lovejade.cn/) · [Docker 映像](https://hub.docker.com/r/nicejade/markdown-online-editor) · [Reveal.js 簡報分頁說明](https://revealjs.com/markdown/)
+**官方資料**　[指定版本 README](https://github.com/nicejade/markdown-online-editor/blob/411c3234d1fa0e586148781fe7d88baf7215d93f/README.md) · [線上編輯器](https://markdown.lovejade.cn/) · [Docker 映像](https://hub.docker.com/r/nicejade/markdown-online-editor) · [Reveal.js 簡報分頁說明](https://revealjs.com/markdown/)
 
-查核於 2026-12-17 · [專案快照 372f547](https://github.com/nicejade/markdown-online-editor/tree/372f547a1a3ef8ffff8e41a33c3dc51d62218f39) · [返回分類清單](../README.md)
+查核於 2026-12-20 · [專案快照 411c323](https://github.com/nicejade/markdown-online-editor/tree/411c3234d1fa0e586148781fe7d88baf7215d93f) · [返回分類清單](../README.md)
