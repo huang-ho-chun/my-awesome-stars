@@ -294,6 +294,8 @@
 
 ## 🎨 設計與可視化工具
 
+[設計與可視化工具研究導覽 · 28 個專案](dashboard/design.md)
+
 ### 圖表和圖形
 - **[figures4papers](https://github.com/ChenLiu-1996/figures4papers)** - 收錄論文等級圖表的 Python 程式、範例與科學製圖 Agent Skill。 (⭐ 9,263)
   - [詳細說明](research-notes/ChenLiu-1996--figures4papers.md)

@@ -20,7 +20,7 @@ confidence: 中
 
 # Dashi PPT｜用瀏覽器改簡報，再輸出可編輯投影片
 
-**87 / 100 · P2**　[官方專案](https://github.com/chuspeeism/dashi-ppt-skill) · [分類導覽](../dashboard/ai.md)
+**87 / 100 · P2**　[官方專案](https://github.com/chuspeeism/dashi-ppt-skill) · [設計導覽](../dashboard/design.md) · [分類導覽](../dashboard/ai.md)
 
 上手門檻 **中** ｜ 維護成本 **中** ｜ 文件查核可信度 **中** ｜ 未實測
 

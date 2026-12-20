@@ -26,7 +26,7 @@ confidence: 中
 
 # MCP for Blender｜讓 Codex 在 Blender 裡搭場景、改材質與試鏡位
 
-**91 / 100　·　P1　·　★★★★★**　 [官方專案](https://github.com/ahujasid/mcp-for-blender) · [本批九篇導覽](../dashboard/pilot-2026-12-16.md)
+**91 / 100　·　P1　·　★★★★★**　 [官方專案](https://github.com/ahujasid/mcp-for-blender) · [設計導覽](../dashboard/design.md) · [本批九篇導覽](../dashboard/pilot-2026-12-16.md)
 
 上手門檻 **中**　｜　維護成本 **中**　｜　文件查核可信度 **中**　｜　未實測
 

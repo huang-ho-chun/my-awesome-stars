@@ -20,7 +20,7 @@ confidence: 中
 
 # Holo Card Studio｜製作可翻轉的全息卡與雙圖光柵卡
 
-**80 / 100 · P2**　[官方專案](https://github.com/EverettFish/holo-card-studio) · [分類導覽](../dashboard/ai.md)
+**80 / 100 · P2**　[官方專案](https://github.com/EverettFish/holo-card-studio) · [設計導覽](../dashboard/design.md) · [分類導覽](../dashboard/ai.md)
 
 上手門檻 **中** ｜ 維護成本 **高** ｜ 文件查核可信度 **中** ｜ 未實測
 
