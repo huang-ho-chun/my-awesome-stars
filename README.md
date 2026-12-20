@@ -364,6 +364,8 @@
 
 ## 🔍 RAG & 知識管理
 
+[RAG 與知識管理研究導覽 · 26 個專案與十題驗收表](dashboard/rag.md)
+
 ### RAG 引擎
 - **[DeepSearcher](https://github.com/zilliztech/deep-searcher)** - 把私有文件載入向量資料庫，結合檢索與 LLM 查詢、產生研究式回答的 Python 工具。 (⭐ 8,345)
   - [詳細說明](research-notes/zilliztech--deep-searcher.md)

@@ -26,7 +26,7 @@ confidence: 中
 
 # MarkItDown｜把 Word、簡報與 PDF 轉成可搜尋的 Markdown 筆記
 
-**92 / 100　·　P1　·　★★★★★**　 [官方專案](https://github.com/microsoft/markitdown) · [本批九篇導覽](../dashboard/pilot-2026-12-16.md)
+**92 / 100　·　P1　·　★★★★★**　 [官方專案](https://github.com/microsoft/markitdown) · [RAG 分類導覽](../dashboard/rag.md) · [本批九篇導覽](../dashboard/pilot-2026-12-16.md)
 
 上手門檻 **中**　｜　維護成本 **低**　｜　文件查核可信度 **中**　｜　未實測
 
