@@ -2,7 +2,7 @@
 title: yt-dlp
 repository_id: 307260205
 repository: yt-dlp/yt-dlp
-category: 視頻/音頻/內容生成
+category: 影片、音訊與內容生成
 tags:
 - 影音歸檔
 - 字幕
@@ -15,8 +15,8 @@ template_updated: '2026-12-18'
 feature_count: 48
 research_level: A
 research_status: completed
-last_reviewed: '2026-12-17'
-reviewed_commit: 484e9d210aa1133f5dd59c27276526089cdf71c2
+last_reviewed: '2026-12-20'
+reviewed_commit: 5069ada7332af7fa0f9ac3c770f402489621cbd7
 tested: false
 score: 93
 priority: P1
@@ -26,7 +26,7 @@ windows_bundle_license: GPL-3.0-or-later
 
 # yt-dlp｜先找字幕，再決定要不要保存整支影片
 
-**93 / 100　·　P1　·　★★★★★**　 [官方專案](https://github.com/yt-dlp/yt-dlp) · [本批九篇導覽](../dashboard/pilot-2026-12-16.md)
+**93 / 100　·　P1　·　★★★★★**　 [官方專案](https://github.com/yt-dlp/yt-dlp) · [分類導覽](../dashboard/media.md) · [本批九篇導覽](../dashboard/pilot-2026-12-16.md)
 
 上手門檻 **中**　｜　維護成本 **中**　｜　文件查核可信度 **中**　｜　未實測
 
@@ -90,14 +90,14 @@ windows_bundle_license: GPL-3.0-or-later
 
 | 項目 | 使用前先知道 |
 |---|---|
-| 官方入口與下載 | [專案首頁](https://github.com/yt-dlp/yt-dlp) · [官方發行檔](https://github.com/yt-dlp/yt-dlp/releases) · [支援網站清單](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/supportedsites.md) |
+| 官方入口與下載 | [專案首頁](https://github.com/yt-dlp/yt-dlp) · [官方發行檔](https://github.com/yt-dlp/yt-dlp/releases) · [支援網站清單](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/supportedsites.md) |
 | 類型 | 跨平台命令列影音下載與歸檔工具，可單獨取得字幕、作品資訊或縮圖。圖形介面另見第 6 節 |
-| 平台 | [官方發行檔對照](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#release-files)列有 Windows 10 以上、macOS 10.15 以上及 Linux 等版本。Windows x64 建議用 `yt-dlp.exe`，ARM64 另有專用檔 |
+| 平台 | [官方發行檔對照](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#release-files)列有 Windows 10 以上、macOS 10.15 以上及 Linux 等版本。Windows x64 建議用 `yt-dlp.exe`，ARM64 另有專用檔 |
 | 費用 | 工具免費，網路流量、磁碟空間與來源平台的訂閱費另計 |
 | 中文 | 可依來源實際提供的語言代碼挑選中文字幕。未確認有完整繁中操作介面，影片也不一定附繁中字幕 |
 | 離線 | 查詢網站及取得遠端內容要連網。已存妥的影音與字幕可在本機使用，網址捷徑仍需連網 |
 | 硬體 | 官方未列統一的 RAM 或 GPU 最低要求。合併影音時要預留原始分軌和成品並存的空間，重新編碼還需額外運算時間 |
-| 維護 | [2026.12.12 版](https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12)修正 YouTube、Bilibili 等網站的擷取問題。[查核版本的更新紀錄](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/Changelog.md)也列出格式篩選修正 |
+| 維護 | 本次核對 2026-12-18 的提交。[2026.12.12 版](https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12)修正 YouTube、Bilibili 等網站的擷取問題。[查核版本的更新紀錄](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/Changelog.md)也列出格式篩選修正 |
 
 ## 02. 專案介紹
 
@@ -107,11 +107,11 @@ windows_bundle_license: GPL-3.0-or-later
 
 ## 03. 功能詳細介紹
 
-可依需求跳到 [字幕](#查詢字幕語言與來源)、[播放清單](#挑選播放清單中的集數)、[影音規格](#查詢可用畫質與音軌)、[後製](#擷取音訊與調整音質)、[歸檔](#自訂檔名與資料夾)、[傳輸](#中斷續傳與暫存檔)或[設定](#保存與隔離常用設定)。各段的英文選項供查找，完整語法見[官方選項表](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#usage-and-options)。
+可依需求跳到 [字幕](#查詢字幕語言與來源)、[播放清單](#挑選播放清單中的集數)、[影音規格](#查詢可用畫質與音軌)、[後製](#擷取音訊與調整音質)、[歸檔](#自訂檔名與資料夾)、[傳輸](#中斷續傳與暫存檔)或[設定](#保存與隔離常用設定)。各段的英文選項供查找，完整語法見[官方選項表](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#usage-and-options)。
 
 ### 查詢字幕語言與來源
 
-用 `--list-subs` 先看平台列出的字幕語言、格式及自動字幕。中文可能分成多種地區或書寫系統，選擇時以該影片實際列出的代碼為準。若顯示連線錯誤，先記成「未能查詢」，避免誤判為無字幕。[字幕選項](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#subtitle-options)
+用 `--list-subs` 先看平台列出的字幕語言、格式及自動字幕。中文可能分成多種地區或書寫系統，選擇時以該影片實際列出的代碼為準。若顯示連線錯誤，先記成「未能查詢」，避免誤判為無字幕。[字幕選項](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#subtitle-options)
 
 ### 只取字幕或其他附檔
 
@@ -123,7 +123,7 @@ windows_bundle_license: GPL-3.0-or-later
 
 ### 選擇與轉換字幕格式
 
-`--sub-format` 能先挑網站提供的格式，`--convert-subs` 則在取得字幕後轉成 SRT、VTT、ASS 或 LRC 等格式。剪輯前先匯入一小段確認時間碼、斷行與中文字，因為格式轉換未必保留每種定位或樣式。[字幕後製](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#post-processing-options)
+`--sub-format` 能先挑網站提供的格式，`--convert-subs` 則在取得字幕後轉成 SRT、VTT、ASS 或 LRC 等格式。剪輯前先匯入一小段確認時間碼、斷行與中文字，因為格式轉換未必保留每種定位或樣式。[字幕後製](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#post-processing-options)
 
 ### 將字幕放進影片
 
@@ -131,11 +131,11 @@ windows_bundle_license: GPL-3.0-or-later
 
 ### 查詢網站與來源支援
 
-可列出內建網站擷取器、閱讀說明並限定要使用的類型。部分未列名的網頁仍可能透過嵌入影片或通用擷取功能處理。反過來，[清單](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/supportedsites.md)列名也無法保證每個網址都能運作。批次開始前先抽一筆。
+可列出內建網站擷取器、閱讀說明並限定要使用的類型。部分未列名的網頁仍可能透過嵌入影片或通用擷取功能處理。反過來，[清單](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/supportedsites.md)列名也無法保證每個網址都能運作。批次開始前先抽一筆。
 
 ### 搜尋影片與整理頻道
 
-支援的來源可以用搜尋詞尋找影片，或整理頻道、播放清單、混合清單及部分帳號動態。以 YouTube 為例，頻道網址可能同時涵蓋一般影片、Shorts 和直播。要找特定課程時，先縮到對應的清單，較容易辨認缺集。[來源功能說明](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#new-features)
+支援的來源可以用搜尋詞尋找影片，或整理頻道、播放清單、混合清單及部分帳號動態。以 YouTube 為例，頻道網址可能同時涵蓋一般影片、Shorts 和直播。要找特定課程時，先縮到對應的清單，較容易辨認缺集。[來源功能說明](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#new-features)
 
 ### 單支影片與整份清單切換
 
@@ -143,7 +143,7 @@ windows_bundle_license: GPL-3.0-or-later
 
 ### 挑選播放清單中的集數
 
-`--playlist-items` 可指定單集、範圍、間隔或從尾端倒數，也能反向選取。例如先挑第一堂、期中和最後一堂確認命名是否一致。選取位置是當下的清單順序，日後若作者插入新集數，仍應以影片 ID 對照。[選片規則](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#video-selection)
+`--playlist-items` 可指定單集、範圍、間隔或從尾端倒數，也能反向選取。例如先挑第一堂、期中和最後一堂確認命名是否一致。選取位置是當下的清單順序，日後若作者插入新集數，仍應以影片 ID 對照。[選片規則](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#video-selection)
 
 ### 快速盤點與逐筆處理
 
@@ -167,19 +167,19 @@ windows_bundle_license: GPL-3.0-or-later
 
 ### 等待預定直播與選擇起點
 
-`--wait-for-video` 可在預定直播開始前間隔檢查。直播預設自目前時間接續，`--live-from-start` 可在部分網站嘗試從開頭取得，屬實驗功能。若活動開場很重要，結束後應核對第一句話與總片長。[直播選項](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#general-options)
+`--wait-for-video` 可在預定直播開始前間隔檢查。直播預設自目前時間接續，`--live-from-start` 可在部分網站嘗試從開頭取得，屬實驗功能。若活動開場很重要，結束後應核對第一句話與總片長。[直播選項](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#general-options)
 
 ### 查詢可用畫質與音軌
 
-`-F` 列出影片當下提供的規格，先看解析度、畫面更新率、編碼及是否有聲音。最高畫質常見影像與音訊分開提供。也能檢查選中的格式或全部格式是否確實可取，避免只憑清單安排後製。[影音格式選項](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#video-format-options)
+`-F` 列出影片當下提供的規格，先看解析度、畫面更新率、編碼及是否有聲音。最高畫質常見影像與音訊分開提供。也能檢查選中的格式或全部格式是否確實可取，避免只憑清單安排後製。[影音格式選項](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#video-format-options)
 
 ### 指定格式與備選規則
 
-`-f` 可以要求特定格式、限制最大解析度、指定編碼或挑選有聲版本，再設定第一順位不存在時可接受的替代格式。例如手機複習版以較小檔案為先，日後剪輯用的母檔則優先保留原始畫質。[格式選擇範例](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#format-selection-examples)
+`-f` 可以要求特定格式、限制最大解析度、指定編碼或挑選有聲版本，再設定第一順位不存在時可接受的替代格式。例如手機複習版以較小檔案為先，日後剪輯用的母檔則優先保留原始畫質。[格式選擇範例](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#format-selection-examples)
 
 ### 依偏好排序格式
 
-`-S` 可讓檔案大小、語言、影像編碼、畫質或更新率優先，另可偏好開放容器格式。排序用來指定哪個條件較重要。若播放器完全不支援某個編碼，應再用篩選排除，避免因沒有首選而選到無法播放的版本。[排序欄位](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#sorting-formats)
+`-S` 可讓檔案大小、語言、影像編碼、畫質或更新率優先，另可偏好開放容器格式。排序用來指定哪個條件較重要。若播放器完全不支援某個編碼，應再用篩選排除，避免因沒有首選而選到無法播放的版本。[排序欄位](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#sorting-formats)
 
 ### 合併影像、音訊與多語音軌
 
@@ -187,7 +187,7 @@ windows_bundle_license: GPL-3.0-or-later
 
 ### 只保存指定時間或章節
 
-`--download-sections` 可用起訖時間或章節標題挑選多個片段，也能由影片結尾倒算。需要 FFmpeg。適合從自己長達數小時的直播找出三段示範。若筆記要連回原片，務必另存每段在原片中的起點。[片段下載](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#download-options)
+`--download-sections` 可用起訖時間或章節標題挑選多個片段，也能由影片結尾倒算。需要 FFmpeg。適合從自己長達數小時的直播找出三段示範。若筆記要連回原片，務必另存每段在原片中的起點。[片段下載](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#download-options)
 
 ### 擷取音訊與調整音質
 
@@ -207,7 +207,7 @@ windows_bundle_license: GPL-3.0-or-later
 
 ### 以 SponsorBlock 標示段落
 
-可查詢 SponsorBlock 的社群標記，把片頭、贊助或其他段落做成章節，也可依選定類別移除。標記依賴外部服務與社群資料。若要整理完整引文，先保留原片長、只加標記，日後比較容易回查。[支援類別](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#sponsorblock-options)
+可查詢 SponsorBlock 的社群標記，把片頭、贊助或其他段落做成章節，也可依選定類別移除。標記依賴外部服務與社群資料。若要整理完整引文，先保留原片長、只加標記，日後比較容易回查。[支援類別](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#sponsorblock-options)
 
 ### 串接播放清單
 
@@ -219,7 +219,7 @@ windows_bundle_license: GPL-3.0-or-later
 
 ### 自訂檔名與資料夾
 
-`-o` 可以把頻道名稱、日期、清單序號和影片 ID 放入檔名，`-P` 則可分別指定字幕、縮圖、暫存檔及成品的位置。檔名能限制長度、替缺漏欄位設定預設文字，或遵守 Windows 的字元限制。若片名容易變動，建議始終保留 ID。[檔名可用欄位](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#output-template)
+`-o` 可以把頻道名稱、日期、清單序號和影片 ID 放入檔名，`-P` 則可分別指定字幕、縮圖、暫存檔及成品的位置。檔名能限制長度、替缺漏欄位設定預設文字，或遵守 Windows 的字元限制。若片名容易變動，建議始終保留 ID。新版已將缺少副檔名欄位的常用輸出範本列為棄用。一般影片、字幕和縮圖可用 `%(id)s.%(ext)s`，讓工具依實際格式填入副檔名。[檔名可用欄位](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#output-template)
 
 ### 防止覆寫與保存檔案時間
 
@@ -227,7 +227,7 @@ windows_bundle_license: GPL-3.0-or-later
 
 ### 另存說明文字與作品資料
 
-`--write-description` 保存介紹，`--write-info-json` 則寫出更詳細的結構化資料。可一起取得清單層級的資料，也能日後重新載入資訊檔。官方提醒 JSON 可能含個人資訊，對外分享筆記只需留下標題、公開網址、影片 ID 等必要欄位。[檔案選項](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#filesystem-options)
+`--write-description` 保存介紹，`--write-info-json` 則寫出更詳細的結構化資料。可一起取得清單層級的資料，也能日後重新載入資訊檔。官方提醒 JSON 可能含個人資訊，對外分享筆記只需留下標題、公開網址、影片 ID 等必要欄位。[檔案選項](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#filesystem-options)
 
 ### 整理留言
 
@@ -243,11 +243,11 @@ windows_bundle_license: GPL-3.0-or-later
 
 ### 整理作品名稱與內嵌資訊
 
-可從標題拆出作者、集數，或統一取代不同寫法，再將整理好的名稱、章節、封面等寫入媒體。另支援檔案系統的延伸屬性，MKV 和 MKA 還能附加資訊 JSON。若成品會公開，應檢查是否夾帶了不打算分享的附檔。[中繼資料編修](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#modifying-metadata)
+可從標題拆出作者、集數，或統一取代不同寫法，再將整理好的名稱、章節、封面等寫入媒體。另支援檔案系統的延伸屬性，MKV 和 MKA 還能附加資訊 JSON。若成品會公開，應檢查是否夾帶了不打算分享的附檔。[中繼資料編修](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#modifying-metadata)
 
 ### 模擬執行與產生清冊
 
-`--simulate` 可先預覽處理結果，不寫出影片或附檔。`--print` 和 `--print-to-file` 可只列選定欄位，`-j` 逐支輸出 JSON，`-J` 則以整個網址為單位。做課程總表時，先比對影片數與已知目錄，確認範圍再執行。[模擬與輸出](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#verbosity-and-simulation-options)
+`--simulate` 可先預覽處理結果，不寫出影片或附檔。`--print` 和 `--print-to-file` 可只列選定欄位，`-j` 逐支輸出 JSON，`-J` 則以整個網址為單位。做課程總表時，先比對影片數與已知目錄，確認範圍再執行。[模擬與輸出](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#verbosity-and-simulation-options)
 
 ### 中斷續傳與暫存檔
 
@@ -271,7 +271,7 @@ HLS 可用 MPEG-TS 容器降低中途斷線導致整份檔案損壞的機會，�
 
 ### 連線設定與帳號授權
 
-可依使用環境設定代理伺服器、來源位址、IPv4 或 IPv6、逾時和區域驗證。部分網站支援帳號登入、雙因素驗證、瀏覽器工作階段、影片密碼或用戶端憑證。僅處理有權存取並保存的內容。登入資料、Cookie 或含驗證資訊的記錄都不應放進公開筆記。[官方驗證支援](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#authentication-options)
+可依使用環境設定代理伺服器、來源位址、IPv4 或 IPv6、逾時和區域驗證。部分網站支援帳號登入、雙因素驗證、瀏覽器工作階段、影片密碼或用戶端憑證。僅處理有權存取並保存的內容。登入資料、Cookie 或含驗證資訊的記錄都不應放進公開筆記。[官方驗證支援](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#authentication-options)
 
 ### 管理觀看紀錄與本機快取
 
@@ -283,23 +283,23 @@ HLS 可用 MPEG-TS 容器降低中途斷線導致整份檔案損壞的機會，�
 
 ### 保存與隔離常用設定
 
-將常用的資料夾、命名模板、語言與速度限制存入[設定檔](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#configuration)，可依任務切換，或使用可攜式設定。`--ignore-config` 適合第一次排錯，能減少原有設定干擾。沿用 youtube-dl 的設定時也可參考[相容性差異](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#differences-in-default-behavior)。
+將常用的資料夾、命名模板、語言與速度限制存入[設定檔](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#configuration)，可依任務切換，或使用可攜式設定。`--ignore-config` 適合第一次排錯，能減少原有設定干擾。沿用 youtube-dl 的設定時也可參考[相容性差異](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#differences-in-default-behavior)。
 
 ### 預設組合與自訂縮寫
 
-[內建組合](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#preset-aliases)包含 MP3、AAC、MP4、MKV 及請求間隔，也能用 `--alias` 把一串常用參數命名成自訂選項。若特定裝置嚴格要求某種編碼，仍要核對成品，副檔名相符不一定能播放。
+[內建組合](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#preset-aliases)包含 MP3、AAC、MP4、MKV 及請求間隔，也能用 `--alias` 把一串常用參數命名成自訂選項。若特定裝置嚴格要求某種編碼，仍要核對成品，副檔名相符不一定能播放。
 
 ### 網站專屬設定
 
-各站能提供的資料不同。部分來源可調整節目順序、音訊位元率、留言排序、多視角拆分或特定內容類型。先查該站的[擷取器參數表](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#extractor-arguments)，確認要的功能有列出，再決定是否值得調整。
+各站能提供的資料不同。部分來源可調整節目順序、音訊位元率、留言排序、多視角拆分或特定內容類型。先查該站的[擷取器參數表](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#extractor-arguments)，確認要的功能有列出，再決定是否值得調整。
 
 ### 外掛與後續處理
 
-[外掛](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#plugins)可擴充支援的來源或新增後製步驟，也能讓已完成的檔案銜接其他本機程式。官方提醒，搜尋路徑中的外掛即使沒有主動使用也會載入，第一次試用可先用內建功能。若要產生自動化清單，優先採用[固定欄位或 JSON](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#embedding-yt-dlp)，避免依賴版本間可能改變的進度文字。
+[外掛](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#plugins)可擴充支援的來源或新增後製步驟，也能讓已完成的檔案銜接其他本機程式。官方提醒，搜尋路徑中的外掛即使沒有主動使用也會載入，第一次試用可先用內建功能。若要產生自動化清單，優先採用[固定欄位或 JSON](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#embedding-yt-dlp)，避免依賴版本間可能改變的進度文字。
 
 ### 版本更新與執行環境管理
 
-可查詢版本、更新官方獨立檔、指定發行版本，或選用 stable、nightly、master 通道。也能調整 JavaScript 執行環境與遠端元件政策。網站改版後若同一來源接連失敗，先對照[官方更新說明](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#update)，再以已知可用的單支影片複查。
+可查詢版本、更新官方獨立檔、指定發行版本，或選用 stable、nightly、master 通道。也能調整 JavaScript 執行環境與遠端元件政策。網站改版後若同一來源接連失敗，先對照[官方更新說明](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#update)，再以已知可用的單支影片複查。
 
 ## 04. 實際應用情境
 
@@ -310,7 +310,7 @@ HLS 可用 MPEG-TS 容器降低中途斷線導致整份檔案損壞的機會，�
 
 ## 05. 安裝與使用方式
 
-**先準備工具。** Windows 10 以上的 x64 電腦可從[官方發行頁](https://github.com/yt-dlp/yt-dlp/releases)取得 `yt-dlp.exe`，放入獨立測試資料夾。這個版本不必另裝 Python。若透過 pip 安裝，查核版本的[環境需求](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#dependencies)列出 Python 3.11 以上。
+**先準備工具。** Windows 10 以上的 x64 電腦可從[官方發行頁](https://github.com/yt-dlp/yt-dlp/releases)取得 `yt-dlp.exe`，放入獨立測試資料夾。這個版本不必另裝 Python。若透過 pip 安裝，查核版本的[環境需求](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#dependencies)列出 Python 3.11 以上。
 
 - 完整 YouTube 支援需要 EJS 與相容的 JavaScript 執行環境。官方 Windows 獨立檔內含 EJS，仍需另備執行環境，官方推薦 Deno。詳見 [EJS 說明](https://github.com/yt-dlp/yt-dlp/wiki/EJS)。
 - 合併分開的影像與音訊、擷取音訊或轉檔時，另備 FFmpeg 和 ffprobe 執行檔。只查字幕通常不需要這一步。
@@ -377,8 +377,8 @@ flowchart TD
 
 **官方資料**
 
-- [固定版本 README 與完整選項表](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#usage-and-options) · [支援來源清單](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/supportedsites.md) · [變更紀錄](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/Changelog.md)
-- [官方發行檔與更新方式](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#release-files) · [EJS 環境需求](https://github.com/yt-dlp/yt-dlp/wiki/EJS) · [FFmpeg 官方下載](https://ffmpeg.org/download.html)
-- [檔案輸出規則](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#output-template) · [影音格式選擇](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#format-selection) · [後製功能](https://github.com/yt-dlp/yt-dlp/blob/484e9d210aa1133f5dd59c27276526089cdf71c2/README.md#post-processing-options)
+- [固定版本 README 與完整選項表](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#usage-and-options) · [支援來源清單](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/supportedsites.md) · [變更紀錄](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/Changelog.md)
+- [官方發行檔與更新方式](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#release-files) · [EJS 環境需求](https://github.com/yt-dlp/yt-dlp/wiki/EJS) · [FFmpeg 官方下載](https://ffmpeg.org/download.html)
+- [檔案輸出規則](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#output-template) · [影音格式選擇](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#format-selection) · [後製功能](https://github.com/yt-dlp/yt-dlp/blob/5069ada7332af7fa0f9ac3c770f402489621cbd7/README.md#post-processing-options)
 
-查核於 2026-12-17 · [專案快照 484e9d2](https://github.com/yt-dlp/yt-dlp/tree/484e9d210aa1133f5dd59c27276526089cdf71c2) · [返回分類清單](../README.md)
+查核於 2026-12-20 · [專案快照 5069ada](https://github.com/yt-dlp/yt-dlp/tree/5069ada7332af7fa0f9ac3c770f402489621cbd7) · [返回分類清單](../README.md)

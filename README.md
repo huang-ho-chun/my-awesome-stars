@@ -494,6 +494,9 @@
 ---
 
 ## 🎬 視頻/音頻/內容生成
+
+[影片、音訊與內容生成研究導覽 · 30 個專案](dashboard/media.md)
+
 - **[小說工作台 Novel Studio](https://github.com/yamasoo/novel-studio)** - 用本機介面與可選 AI 維護繁體中文長篇小說的設定、章綱、候選稿、伏筆及匯出流程。 (⭐ 4)
   - [詳細說明](research-notes/yamasoo--novel-studio.md)
 - **[Translation Gateway](https://github.com/rictirse/TranslationGateway)** - 配合 PotPlayer 與自選 LLM，將日文影片或直播字幕即時轉成繁體中文，並管理術語及修正紀錄。 (⭐ 23)
@@ -522,7 +525,7 @@
   - [詳細說明](research-notes/Vincentwei1021--video-shotcraft.md)
 - **[HyperFrames](https://github.com/heygen-com/hyperframes)** - 讓 Coding Agent 以 HTML 與網頁元件製作、預覽及渲染影片的框架。 (⭐ 74,077)
   - [詳細說明](research-notes/heygen-com--hyperframes.md)
-- **[lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)** - 提供 59 種可套用與自訂的程式製片風格，供 Claude Code 製作影片。 (⭐ 8,769)
+- **[lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)** - 提供 15 類、99 種影片風格，可從範例選擇並自訂影片。 (⭐ 8,769)
   - [詳細說明](research-notes/lemomo-ai--lemo-opuscar.md)
 - **[animate](https://github.com/cth9191/animate)** - 讓 Claude Code 依分鏡與風格提示，製作可輸出 MP4 的程式動畫 Skill。 (⭐ 1,019)
   - [詳細說明](research-notes/cth9191--animate.md)
@@ -558,7 +561,7 @@
 - **[DashPlayer](https://github.com/solidSpoon/DashPlayer)** - 結合雙語字幕、逐句精聽、查詞與本機字幕生成的英語學習播放器。 (⭐ 4,465)
   - [詳細說明](research-notes/solidSpoon--DashPlayer.md)
 
-- **[story-to-handdrawn-video](https://github.com/gnipbao/story-to-handdrawn-video)** - 讓 Agent 將中文故事或圖片製成手繪日記漫畫風格的直式靜音動畫。 (⭐ 2,131)
+- **[story-to-handdrawn-video](https://github.com/gnipbao/story-to-handdrawn-video)** - 將中文故事或插畫做成逐層顯色或整頁翻書的直式靜音動畫。 (⭐ 2,131)
   - [詳細說明](research-notes/gnipbao--story-to-handdrawn-video.md)
 
 
