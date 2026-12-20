@@ -1,629 +1,144 @@
-# CodeGraph｜給 AI Coding Agent 使用的本地程式碼關係圖
-
-> 來源：[colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)
-
-- 類型：Developer Tool / Code Knowledge Graph / MCP 工具
-- 適合搭配：Codex CLI、Claude Code、Cursor、Gemini CLI、OpenCode、GitHub Copilot、Kiro 等
-- 對我的判斷：**很適合，可以實際試用**
-
-## 1. 這是什麼？
-
-一句話來說：
-
-> **CodeGraph = 先把整個程式專案建立成「程式碼關係圖」，讓 Codex / Claude Code / Cursor 不需要每次都靠 grep、讀一堆檔案來理解專案。**
-
-它不是另一個 AI coding agent，而是**幫 coding agent 提供更精準 codebase context 的基礎工具**。
-
-假設專案：
-
-```text
-report_implement/
-├── AGENTS.md
-├── pod_report/
-│   ├── build_report.py
-│   ├── md_to_pdf.py
-│   └── src/
-│       ├── run.py
-│       ├── cpu.py
-│       ├── gpu.py
-│       └── network.py
-└── tests/
-```
-
-如果問 Codex：
-
-> 「幫我修改 GPU report 的產生流程，但不要影響 PDF pipeline。」
-
-正常情況下，AI 可能必須自己探索：
-
-```text
-grep GPU
-↓
-讀 run.py
-↓
-發現呼叫 gpu.py
-↓
-讀 gpu.py
-↓
-找誰呼叫 run.py
-↓
-讀 build_report.py
-↓
-找 PDF pipeline
-↓
-讀 md_to_pdf.py
-↓
-開始理解關係
-```
-
-這就是 Coding Agent 很常見的：
-
-**Search → Read → Search → Read → Search → Read**
-
-CodeGraph 的想法則是先做：
-
-```text
-codegraph init
-
-            build_report.py
-                  │
-                  ▼
-               run.py
-             /    │    \
-            ▼     ▼     ▼
-         cpu.py gpu.py network.py
-                  │
-                  ▼
-             output.md
-                  │
-                  ▼
-            md_to_pdf.py
-```
-
-它會建立包含 **symbol、call edge、dependency、cross-file relationship** 等資訊的 graph。
-
-之後 Agent 可以直接查：
-
-- GPU report 相關 code 在哪？
-- 誰呼叫這個 function？
-- 這個 function 呼叫哪些東西？
-- 改這裡可能影響哪些地方？
-- A 到 B 的 call path 是什麼？
-
-而不是每一次都重新探索整個 repository。
-
+---
+title: "CodeGraph"
+repository: colbymchenry/codegraph
+category: AI Agent & 大模型
+tags: [本機專案索引, Agent 工具]
+resource_type: tool
+research_template: tool
+research_template_version: '2.0'
+template_updated: '2026-12-19'
+research_level: A
+research_status: completed
+last_reviewed: '2026-12-19'
+reviewed_commit: 6b9839fe13e62d8ea2836f49dbd043b0ef05b398
+tested: false
+confidence: 中
+feature_count: 9
+score: 73
+priority: P3
 ---
 
-## 2. 它真正有價值的地方：不是畫圖
+# CodeGraph｜查詢專案內的相依關係與測試範圍
 
-名字叫 CodeGraph，很容易讓人以為：
+**73 / 100 · P3 · ★★★**　[官方專案](https://github.com/colbymchenry/codegraph) · [分類導覽](../dashboard/ai.md)
 
-> 「就是把 code 畫成 dependency graph。」
+上手門檻 **中** ｜ 維護成本 **中** ｜ 文件查核可信度 **中** ｜ 未實測
 
-其實**重點不是 UI，而是給 AI Agent 使用。**
+[基本資料](#01-基本資料) · [專案介紹](#02-專案介紹) · [功能詳細介紹](#03-功能詳細介紹) · [實際應用情境](#04-實際應用情境) · [安裝與使用方式](#05-安裝與使用方式) · [替代方案比較](#06-替代方案比較) · [綜合評價](#07-綜合評價)
 
-整體概念比較像：
+<details>
+<summary>展開 9 項功能索引</summary>
 
-```text
-你的 Code
-   ↓
-CodeGraph Index
-   ↓
-Code Knowledge Graph
-   ↓
-MCP
-   ↓
-Codex / Claude Code / Cursor
-```
+- [設定代理](#設定代理)
+- [建立與更新索引](#建立與更新索引)
+- [查看檔案分布](#查看檔案分布)
+- [名稱與單一節點](#名稱與單一節點)
+- [整合式探索](#整合式探索)
+- [雙向追蹤](#雙向追蹤)
+- [路由與跨平台關係](#路由與跨平台關係)
+- [影響與測試](#影響與測試)
+- [循環與維護](#循環與維護)
 
-CodeGraph 可以作為 Coding Agent 理解 repository 的額外工具。
+</details>
 
-這也是為什麼它跟我目前的使用方式關係很大。
+## 01. 基本資料
 
-我現在大量使用：
+| 項目 | 使用前先知道 |
+|---|---|
+| 官方入口與下載 | [使用說明](https://github.com/colbymchenry/codegraph/blob/6b9839fe13e62d8ea2836f49dbd043b0ef05b398/README.md) · [發行頁](https://github.com/colbymchenry/codegraph/releases) |
+| 類型 | 本機專案索引 |
+| 平台 | Windows、macOS、Linux，獨立版本內含執行環境 |
+| 費用 | 可使用本機 CLI，外部代理另計 |
+| 中文 | 以原始專案的名稱查詢，繁中支援未確認 |
+| 離線 | 本地索引與結構查詢可在本機執行 |
+| 硬體 | 索引需要磁碟與記憶體，依檔案規模而異 |
+| 維護 | 查核版本提交於 2026-12-13，可查[變更紀錄](https://github.com/colbymchenry/codegraph/commits/6b9839fe13e62d8ea2836f49dbd043b0ef05b398/) |
 
-```text
-Codex
-+
-AGENTS.md
-+
-專案說明文件
-+
-AI 協作開發
-```
+## 02. 專案介紹
 
-CodeGraph 正好補另外一塊：
+請助理修正一個問題時，最怕功能看起來修好了，另一個共用相同處理步驟的入口卻出錯。CodeGraph 替一份本機專案建立可查詢的關係圖，讓助理能回答哪些功能會用到同一個元件、變更後有哪些地方值得重新測試。
 
-```text
-AGENTS.md
-「這個專案應該怎麼工作」
+對主要使用成品的人，最容易理解的輸出是驗收清單。可以要求助理把檔名、函式與呼叫路徑換成操作描述，像是「修改日期顯示後要一起檢查列表、匯出與預覽」。只有在手上確實有對應專案時，這些查詢才有依據，查詢前也要核對版本。
 
-設計文件
-「為什麼當初這樣設計」
+## 03. 功能詳細介紹
 
-CodeGraph
-「程式現在實際上怎麼連在一起」
+### 設定代理
 
-Git / commit
-「程式怎麼演變成現在這樣」
-```
+`codegraph install --print-config codex` 先列出設定片段，不寫檔。正式連線可指定目標與安裝位置。若只想在終端機查詢，可以先不改代理設定。
 
-這四個其實是在解決不同問題。
+### 建立與更新索引
 
----
+`init` 初始化，`sync` 處理增量，`index` 完整重建，`status` 可回報統計和狀態。專案剛切換版本，先更新再請助理解釋，避免引用已消失的項目。
 
-## 3. 對我最有用的功能
+### 查看檔案分布
 
-### 3.1 讓 Codex 更快理解既有專案
+`files` 支援樹狀、平面、分組與套件等檢視，也能限制深度、納入或排除測試。想知道一項工作牽涉哪些資料夾，先從高層目錄開始。
 
-例如現在的 report pipeline。
+### 名稱與單一節點
 
-可能會問：
+`query` 可以查名稱、限制類型和結果數。`node` 再讀取一個項目或帶行號的檔案。多個位置同名時，請助理在答案標明完整路徑。
 
-> 修改 `build_report.py` 的某段邏輯。
+### 整合式探索
 
-Codex 原本可能先花很多 context：
+MCP 預設公開 `codegraph_explore`，可一次提供相關項目、呼叫路徑和影響摘要。用一句具體問題查詢，比要求列出整個專案更容易檢查答案。
 
-```text
-read
-grep
-read
-grep
-read
-...
-```
+### 雙向追蹤
 
-CodeGraph 的設計，就是讓 agent 可以更直接取得 relevant context。
+`callers` 查誰使用某項功能，`callees` 查它還會呼叫誰，`implementations` 找實作或延伸類型。要修一個共用服務時，先區分上游用戶與下游依賴。
 
-作者自己的 benchmark 宣稱，在七個 repository 上平均：
+### 路由與跨平台關係
 
-- token 約減少 62%
-- cost 約降低 44%
+文件說明部分網頁框架可把網址路由連到處理動作，另有混合 iOS、React Native 和 Expo 關係辨認。支援程度會受實際框架和動態分派方式影響。
 
-不過這是**專案作者自己的 benchmark**，不能直接理解成使用 Codex 時一定會得到相同幅度。
+### 影響與測試
 
-真正效果仍然會受到 repository 大小、codebase 結構、語言、cross-file dependency 複雜度、問題本身，以及 Coding Agent 原本 code search 能力影響。
+`impact` 可指定追蹤深度，`affected` 尋找變更可能對應的測試檔。結果適合拿來安排重測順序，沒有列到的操作仍可能受資料或設定變更影響。
 
-對我而言，比省 token 更重要的其實可能是：
+### 循環與維護
 
-> **減少 Codex 看漏 dependency。**
+`cycles` 查循環引用，有結果時退出碼為 1。索引意外中斷才需要檢查殘留鎖。`uninit` 移除單一專案索引，和解除整套代理安裝的 `uninstall` 用途不同。
 
-### 3.2 Impact Analysis
+## 04. 實際應用情境
 
-這可能反而是我最值得使用的功能。
+1. 請代理從報表匯出功能列出可能要重測的入口。
+2. 在版本更新前後比對相同名稱，核對路徑是否改變。
+3. 只用命令列查測試清單，再交由維護者判斷哪些項目優先。
 
-例如準備修改：
+## 05. 安裝與使用方式
 
-```text
-generate_gpu_report()
-```
+1. Windows 可查[官方安裝文件](https://colbymchenry.github.io/codegraph/)。已有 npm 可用 `npm i -g @colbymchenry/codegraph`。
+2. 先在專案副本執行 `codegraph init --local-only`，接著用 `codegraph status` 確認範圍。
+3. 查一個自己熟悉的功能，請助理把結果還原成可操作的測試清單。預期流程缺席時先查語言與框架支援。
 
-CodeGraph 可以從 graph 找出：
+## 06. 替代方案比較
 
-```text
-generate_gpu_report
-        ↑
-      run.py
-        ↑
- build_report.py
-        ↑
-   report pipeline
-```
+| 方案 | 適合 | 代價與限制 |
+|---|---|---|
+| GitNexus|希望有圖形介面看執行路徑|需索引與對應執行環境 |
+| 既有測試手冊|只驗收成品|新增功能另需維護 |
 
-也就是協助回答：
+## 07. 綜合評價
 
-> **「改這裡可能影響到哪裡？」**
+**有固定維護的專案時再試。** 若只關心軟體怎麼用，直接看官方操作手冊比較快。舊版多個獨立 MCP 工具的操作說明不宜直接沿用。
 
-README 將這類功能描述成 change 的 **blast radius / impact radius**。
+<details>
+<summary>查看評分依據與配分</summary>
 
-這跟我原本的工程工作方式其實非常接近。以前 Firmware / Kernel debug 很常做的事情，本質上就是：
+| 評估項目 | 得分 | 滿分 |
+|---|---:|---:|
+| 需求契合 | 15 | 30 |
+| 功能實用 | 17 | 20 |
+| 工作流程整合 | 12 | 15 |
+| 操作便利 | 7 | 10 |
+| 使用成本 | 9 | 10 |
+| 維護狀態 | 9 | 10 |
+| 相對優勢 | 4 | 5 |
+| **合計** | **73** | **100** |
 
-```text
-這個 function 是誰 call？
-↓
-這個 value 從哪裡來？
-↓
-改這個 property 哪些地方受到影響？
-↓
-哪條 execution path 會走進來？
-```
+依上述使用需求與文件估計，未執行效能測試。
 
-CodeGraph 等於把這種思考方式做成 Agent 可以直接查詢的工具。
+</details>
 
-因此它的價值不只是「AI 找 code 比較快」，更重要的是：
+查核於 2026-12-19 · [官方說明](https://github.com/colbymchenry/codegraph/blob/6b9839fe13e62d8ea2836f49dbd043b0ef05b398/README.md) · [專案快照 6b9839f](https://github.com/colbymchenry/codegraph/tree/6b9839fe13e62d8ea2836f49dbd043b0ef05b398) · [回收藏首頁](../README.md)
 
-> **AI 在修改 code 之前，可以更有系統地確認影響範圍。**
-
-### 3.3 Codebase 視覺化
-
-也可以直接執行：
-
-```bash
-codegraph ui
-```
-
-然後從瀏覽器查看本地 UI。
-
-README 描述的介面概念大致是：
-
-```text
-Callers
-   │
-   ▼
-Current Symbol
-   │
-   ▼
-Callees
-```
-
-也就是可以直接從某個 symbol 往上、往下探索：
-
-- 誰呼叫它
-- 它呼叫誰
-- 對應 source code
-- 相關 dependency
-
-所以如果接手陌生專案，也可以自己拿它來探索，不一定只有 AI Agent 才能使用。
-
----
-
-## 4. 實際可以怎麼用？
-
-基本流程比想像中簡單。
-
-Linux 安裝：
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/colbymchenry/codegraph/main/install.sh | sh
-```
-
-接著：
-
-```bash
-codegraph install
-```
-
-它會偵測 Coding Agent，並協助把 CodeGraph MCP 接進去。
-
-然後進入自己的專案：
-
-```bash
-cd report_implement
-codegraph init
-```
-
-它會產生：
-
-```text
-.codegraph/
-```
-
-裡面就是 local index。
-
-整體流程：
-
-```text
-安裝 CodeGraph
-      ↓
-連接 Coding Agent / MCP
-      ↓
-進入 Repository
-      ↓
-codegraph init
-      ↓
-建立 local code graph
-      ↓
-Codex / Claude Code 等 Agent 查詢 graph
-```
-
-目前 CodeGraph 也有 auto-sync 的設計：
-
-```text
-修改 code
-     ↓
-CodeGraph 偵測
-     ↓
-更新 graph
-     ↓
-Coding Agent 查到最新關係
-```
-
-因此不是每修改一次 code，都要手動重新執行完整的 `init`。
-
----
-
-## 5. 一個很重要的點：100% Local
-
-這點對工作環境尤其重要。
-
-CodeGraph README 強調它的 code graph 是：
-
-**100% local。**
-
-也就是：
-
-```text
-Source Code
-     ↓
-local indexing
-     ↓
-.codegraph/
-     ↓
-local MCP
-     ↓
-Coding Agent
-```
-
-CodeGraph 本身不是：
-
-```text
-Source Code
-↓
-上傳 CodeGraph Cloud
-↓
-分析
-```
-
-所以如果拿公司 code 使用，至少在 CodeGraph 這一層，不需要為了建立 graph 把 source code 上傳到 CodeGraph 的服務。
-
-但需要分清楚：
-
-> **CodeGraph local，不代表整個 AI coding pipeline 都是 local。**
-
-Codex、Claude Code 或其他 Coding Agent 本身如何處理程式碼，是另外一個獨立問題。
-
----
-
-## 6. 它跟現在寫的專案文件會不會重疊？
-
-目前可能會維護：
-
-```text
-AGENTS.md
-00_map
-04_phase1
-設計決策
-pipeline 說明
-```
-
-乍看可能會想：
-
-> 「既然 CodeGraph 自己知道 code 關係，那我還寫這些幹嘛？」
-
-其實兩者是**互補**，不是互相取代。
-
-例如 CodeGraph 可以知道：
-
-```text
-build_report.py
-      ↓
-run.py
-      ↓
-gpu.py
-```
-
-它知道的是：
-
-> **「現在 code 是什麼、怎麼連。」**
-
-但是設計文件可能記錄：
-
-> 原本考慮 A / B / C 三種方式，最後因為 X 原因選 B。未來如果需求 Y 出現，可以改成 C。
-
-CodeGraph 並不知道這件事情。
-
-因此 AI coding 環境可以變成：
-
-```text
-                 Codex
-              /    |    \
-             /     |     \
-            ▼      ▼      ▼
-
-       AGENTS.md  Docs   CodeGraph
-           │       │        │
-           ▼       ▼        ▼
-        Rules   Decisions  Reality
-
-       怎麼做    為何做    Code怎麼連
-```
-
-這樣其實比單純堆很多 Markdown 文件更健康。
-
-### 人工文件保留
-
-- 需求
-- 規則
-- 設計決策
-- 為什麼這樣設計
-- 限制
-- 歷史背景
-- 未來規劃
-
-### CodeGraph 處理
-
-- 誰 call 誰
-- dependency
-- symbol relationship
-- cross-file relationship
-- call path
-- change impact
-- 現在程式碼實際結構
-
-也就是把「程式碼結構事實」盡量交給工具自動維護。
-
----
-
-## 7. 哪些情況沒必要用？
-
-它不是每個 repository 都需要。
-
-如果專案只有：
-
-```text
-main.py
-utils.py
-config.py
-```
-
-總共大約 1,000 行 code，Codex 用 `grep + read` 很快就能理解。這種情況多一個 CodeGraph 反而不一定有明顯價值。
-
-CodeGraph 的價值通常會隨著以下因素增加：
-
-```text
-檔案數量 ↑
-module 數量 ↑
-cross-file call ↑
-dependency ↑
-AI 修改頻率 ↑
-多人維護 ↑
-```
-
-只有 10 files 可能沒有太大感覺；但到了 100+、500+、1000+ files，Agent 每次重新探索 codebase 的成本就會開始變得明顯。
-
-因此比較適合：
-
-- 中大型 repository
-- 長期維護專案
-- 模組很多的專案
-- cross-file dependency 複雜的專案
-- 常使用 AI Coding Agent 修改 code 的專案
-- 接手陌生 codebase
-- refactor 前需要 impact analysis
-
----
-
-## 8. 對我的實際價值
-
-我的判斷是：
-
-> **很適合，可以實際試用。**
-
-不是單純「先收藏」。
-
-原因不是因為會 Python，也不是因為以前做 Kernel，而是現在的開發模式已經逐漸變成：
-
-```text
-我
- ↓
-規劃 / Decision
- ↓
-AGENTS.md + Docs
- ↓
-Codex
- ↓
-修改 Repository
- ↓
-我 Review
-```
-
-CodeGraph 很自然可以插在這裡：
-
-```text
-我
- ↓
-規劃
- ↓
-AGENTS.md + Docs
- ↓
-Codex
- ↕
-CodeGraph
- ↓
-Repository
-```
-
-尤其如果一直在思考：
-
-> 「怎麼讓 AI 理解我的專案，又不要維護一大堆重複文件？」
-
-CodeGraph 剛好可以把**「程式碼結構事實」**這部分從人工文件裡拿掉。
-
-仍然由人維護需求、規則、設計決策、重要背景；至於誰 call 誰、dependency、symbol 關係、change impact，則交給 CodeGraph。
-
-這個分工很適合目前 AI 協作開發的方式。
-
----
-
-## 9. 建議怎麼試
-
-先不用直接拿最大的工作專案測。
-
-可以先拿目前已有一定結構、但又不至於太大的 report pipeline 做小實驗：
-
-```text
-① 原本 Codex
-   ↓
-問 3～5 個 codebase 問題
-
-② 安裝 CodeGraph
-   ↓
-codegraph init
-
-③ 再讓 Codex 做類似問題
-
-④ 比較
-   ├─ Codex tool calls
-   ├─ 是否亂讀檔
-   ├─ 理解 dependency 是否正確
-   ├─ 修改前有沒有找到 impact
-   └─ 整體速度
-```
-
-可以刻意測這幾類問題：
-
-### Code navigation
-
-> 這個 function 是從哪裡被呼叫的？
-
-### Dependency
-
-> GPU report 最後到 PDF 的完整流程是什麼？
-
-### Impact analysis
-
-> 如果修改這個 function，可能影響哪些 module？
-
-### Refactor
-
-> 我要把這段功能抽成共用 module，哪些 caller 需要一起改？
-
-### Bug tracing
-
-> 這個 value 從入口一路傳到這裡經過哪些 function？
-
-如果使用 CodeGraph 後，Codex 明顯少讀很多無關檔案、比較快找到正確 dependency、修改前更容易找出 impact、大型任務比較不容易漏掉 caller，那就值得導入較大的工作專案。
-
-反過來，如果目前專案規模下完全感覺不到差異，也不用為了「有 graph 很酷」硬增加一層工具。
-
----
-
-## 10. 最後判斷
-
-### 值不值得研究？
-
-**很適合，可以實際使用。**
-
-它不是那種需要先花很多時間研究理論才能知道有沒有用的工具。
-
-最好的方式反而是：
-
-> **直接找一個正在用 Codex 維護的 repository，裝起來跑一次。**
-
-如果有效，它會直接改善目前已經存在的 AI coding workflow。
-
-我最看重的不是單純：
-
-> 「省多少 Token。」
-
-而是：
-
-> **讓 Agent 更快理解 repository、降低漏看 dependency 的機率，並在修改程式前更可靠地分析 impact。**
-
-對現在的使用方式來說，這三點比單純節省 token 更有價值。
-
----
-
-## 相關連結
-
-- [CodeGraph GitHub](https://github.com/colbymchenry/codegraph)
+[舊版長篇筆記](https://github.com/huang-ho-chun/my-awesome-stars/blob/b92c8295ab283afab1e9308fa436da07fd86cfb9/research-notes/colbymchenry--codegraph.md)保留當時的技術討論。操作指令與版本需求請以本頁查核資料為準。

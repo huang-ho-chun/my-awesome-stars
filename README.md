@@ -24,6 +24,8 @@
 
 ## 🤖 AI Agent & 大模型
 
+[AI Agent 與大模型研究導覽 · 76 個專案](dashboard/ai.md)
+
 ### 框架/引擎
 - **[3dcodeverse](https://github.com/gaoypeng/3dcodeverse)** - 提供讓 Agent 以規劃、執行與視覺回饋製作 3D 資產的研究框架與資料集。 (⭐ 251)
   - [詳細說明](research-notes/gaoypeng--3dcodeverse.md)
@@ -86,7 +88,7 @@
   - [詳細說明](research-notes/virgiliojr94--book-to-skill.md)
 - **[VoxCPM](https://github.com/OpenBMB/VoxCPM)** - 支援多語言朗讀、聲音設計與參考聲音複製的語音模型。 (⭐ 37,639)
   - [詳細說明](research-notes/OpenBMB--VoxCPM.md)
-- **[VibeVoice](https://github.com/microsoft/VibeVoice)** - 涵蓋長音訊辨識、多人語音與串流合成的語音 AI 專案。 (⭐ 54,336)
+- **[VibeVoice](https://github.com/microsoft/VibeVoice)** - 用於長音訊辨識、講者與時間標記。舊版多人合成示範已停用。 (⭐ 54,336)
   - [詳細說明](research-notes/microsoft--VibeVoice.md)
 
 ### Agent Skills
@@ -161,7 +163,7 @@
   - [詳細說明](research-notes/zarazhangrui--follow-builders.md)
 
 ### 其他 Agent 相關
-- **[BettaFish（微輿）](https://github.com/666ghj/BettaFish)** - 以多個 AI Agent 搜尋新聞與社群資料，整理觀點並產出互動式 HTML 輿情報告。 (⭐ 42,861)
+- **[BettaFish（微輿）](https://github.com/666ghj/BettaFish)** - 原為多代理輿情分析工具。查核版本僅有重構公告，暫緩安裝。 (⭐ 42,861)
   - [詳細說明](research-notes/666ghj--BettaFish.md)
 - **[agentic-rag-for-dummies](https://github.com/GiovanniPasq/agentic-rag-for-dummies)** - 用 LangGraph 示範 Agentic RAG 組件與流程的教學專案。 (⭐ 4,172)
   - [詳細說明](research-notes/GiovanniPasq--agentic-rag-for-dummies.md)

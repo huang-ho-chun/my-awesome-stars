@@ -26,7 +26,7 @@ confidence: 中
 
 # Prompt Optimizer｜用相同素材比較兩版提示詞，留下有效的寫法
 
-**87 / 100　·　P2　·　★★★★☆**　 [官方專案](https://github.com/linshenkx/prompt-optimizer) · [本批九篇導覽](../dashboard/pilot-2026-12-16.md)
+**87 / 100　·　P2　·　★★★★☆**　 [官方專案](https://github.com/linshenkx/prompt-optimizer) · [回分類導覽](../dashboard/ai.md) · [本批九篇導覽](../dashboard/pilot-2026-12-16.md)
 
 上手門檻 **低**　｜　維護成本 **中**　｜　文件查核可信度 **中**　｜　未實測
 
