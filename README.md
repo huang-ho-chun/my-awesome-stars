@@ -197,6 +197,8 @@
 [學習資源研究導覽 · 41 個入口、40 個專案](dashboard/learning.md)
 
 ### AI 基礎
+- **[Mathematical Foundations of Reinforcement Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning)** - 以格子世界例題與中英講課影片，循序介紹強化學習的數學基礎與經典演算法。 (⭐ 18,857)
+  - [詳細說明](research-notes/MathFoundationRL--Book-Mathematical-Foundation-of-Reinforcement-Learning.md)
 - **[30u30](https://github.com/Ojhaharsh/30u30)** - 以 30 天的閱讀筆記、Notebook、從零實作與練習，引導學習 30 篇重要 AI 論文。 (⭐ 1,066)
   - [詳細說明](research-notes/Ojhaharsh--30u30.md)
 - **[generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners)** - 微軟的 21 課生成式 AI 入門課程，兼顧概念與實作。 (⭐ 119,863)
