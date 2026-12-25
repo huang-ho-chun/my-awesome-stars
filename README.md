@@ -47,6 +47,10 @@
   - [詳細說明](research-notes/fathah--hermes-desktop.md)
 
 ### Agent 工具
+- **[Open WebUI](https://github.com/open-webui/open-webui)** - 自架 AI 聊天介面，可連接本機 Ollama 或 OpenAI 相容服務。 (⭐ 162,035)
+  - [詳細說明](research-notes/open-webui--open-webui.md)
+- **[GPT Researcher](https://github.com/assafelovic/gpt-researcher)** - 將研究問題拆成子題，讀取網頁或本機文件，彙整為附來源的報告。 (⭐ 31,329)
+  - [詳細說明](research-notes/assafelovic--gpt-researcher.md)
 - **[Prompt Optimizer](https://github.com/linshenkx/prompt-optimizer)** - 提供提示詞改寫、測試與比較的網頁及桌面工具，幫助整理可重用的 Prompt。 (⭐ 39,633)
   - [詳細說明](research-notes/linshenkx--prompt-optimizer.md)
 - **[CLI-Anything](https://github.com/HKUDS/CLI-Anything)** - 為軟體建立可讓 AI Agent 呼叫的命令列介面，也提供現成 CLI 的搜尋與安裝入口。 (⭐ 57,611)
@@ -163,6 +167,8 @@
   - [詳細說明](research-notes/zarazhangrui--follow-builders.md)
 
 ### 其他 Agent 相關
+- **[NVIDIA Open Computer Agent（NOCA）](https://github.com/NVIDIA/NOCA)** - 在隔離測試環境評估桌面、瀏覽器與終端機 Agent，並檢視工具核准及操作紀錄。 (⭐ 12,777)
+  - [詳細說明](research-notes/NVIDIA--NOCA.md)
 - **[BettaFish（微輿）](https://github.com/666ghj/BettaFish)** - 原為多代理輿情分析工具。查核版本僅有重構公告，暫緩安裝。 (⭐ 42,861)
   - [詳細說明](research-notes/666ghj--BettaFish.md)
 - **[agentic-rag-for-dummies](https://github.com/GiovanniPasq/agentic-rag-for-dummies)** - 用 LangGraph 示範 Agentic RAG 組件與流程的教學專案。 (⭐ 4,172)
@@ -379,6 +385,8 @@
   - [詳細說明](research-notes/supermemoryai--supermemory.md)
 
 ### 知識庫管理
+- **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** - 把 PDF、DOCX 等文件放入工作區，搭配本機或雲端模型做可查來源的問答。 (⭐ 69,597)
+  - [詳細說明](research-notes/Mintplex-Labs--anything-llm.md)
 - **[Hindsight](https://github.com/vectorize-io/hindsight)** - 為 Agent 提供可寫入、查回與整理的長期記憶服務及 SDK。 (⭐ 60,916)
   - [詳細說明](research-notes/vectorize-io--hindsight.md)
 - **[史記知識庫](https://github.com/baojie/shiji-kb)** - 將《史記》人物、事件與地點標註並連成可跳轉、可搜尋的互動閱讀與知識圖譜。 (⭐ 3,469)
@@ -657,6 +665,8 @@
   - [詳細說明](research-notes/liketrek--TREK.md)
 
 ### 簡歷與個人品牌
+- **[Resume Matcher](https://github.com/srbhr/Resume-Matcher)** - 依職缺從主履歷製作可編輯版本，支援求職信、版型調整與 PDF 匯出。 (⭐ 29,715)
+  - [詳細說明](research-notes/srbhr--Resume-Matcher.md)
 - **[magic-resume](https://github.com/JOYCEQL/magic-resume)** - 提供即時預覽、主題與 PDF 匯出的開源履歷編輯器。 (⭐ 10,571)
   - [詳細說明](research-notes/JOYCEQL--magic-resume.md)
 
