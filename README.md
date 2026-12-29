@@ -96,6 +96,8 @@
   - [詳細說明](research-notes/microsoft--VibeVoice.md)
 
 ### Agent Skills
+- **[minimal-concept-diagrams](https://github.com/longhaiqwe/minimal-concept-diagrams)** - 將文章重點畫成適合手機閱讀的中文概念圖，輸出可編輯的 SVG 與 PNG。 (⭐ 4)
+  - [詳細說明](research-notes/longhaiqwe--minimal-concept-diagrams.md)
 - **[pstack-claude](https://github.com/michael-denyer/pstack-claude)** - 將 Cursor 的 pstack 開發流程移植到 Claude Code、Codex 等工具，並提供跨工具安裝器。 (⭐ 5,532)
   - [詳細說明](research-notes/michael-denyer--pstack-claude.md)
 - **[pstack（獨立鏡像）](https://github.com/backnotprop/pstack)** - 將 Cursor 的 pstack 整理成可分開安裝的 Agent Skills，涵蓋測試、架構討論與驗證。 (⭐ 7,024)
